@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پلانا روژانە - وەشانا پرۆفیشناڵ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Noto+Kufi+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <!-- Font Awesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Professional Preloader Section -->
+    <div id="preloader">
+        <div class="preloader-card">
+            <div class="preloader-content-wrapper">
+                <!-- Main Panel -->
+                <div class="preloader-main">
+                    <div class="creator-logo">TM</div>
+                    <h2>پلانا روژانە</h2>
+                    <h3>ئامادەکریە ژلایێ: <strong>مامۆستا طاهر محمود محمد</strong></h3>
+                </div>
+                <!-- Details Panel -->
+                <div class="preloader-details">
+                    <div class="preloader-info">
+                        <div><i class="fas fa-school"></i><span>قوتابخانا: <strong>جودی یابنه‌ره‌ت یا تێكه‌ل</strong></span></div>
+                        <div><i class="fas fa-phone"></i><span>ژمارا تەلەفونێ: <strong>07503727069</strong></span></div>
+                    </div>
+                    <div class="preloader-socials">
+                        <a href="https://www.snapchat.com/add/tahermahmoud98?share_id=Npt2HjbFTP0&locale=ar-EG" target="_blank" aria-label="Snapchat"><i class="fab fa-snapchat"></i></a>
+                        <a href="https://www.threads.com/@taher_mahmoud98" target="_blank" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                        <a href="https://www.instagram.com/taher_mahmoud98?igsh=dm5jN3ZtMmttcDg5" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/16KUSHtffJ/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="viber://chat?number=+9647503727069" target="_blank" aria-label="Viber"><i class="fab fa-viber"></i></a>
+                        <a href="https://t.me/+9647503727069" target="_blank" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="https://wa.me/9647503727069" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <button id="preloader-start-btn"><i class="fas fa-rocket"></i> ده‌سپێبكه‌</button>
+                </div>
+            </div>
+            <div class="preloader-footer">
+                <p>© 2025 - هەمی ماف پاراستینە</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Main content wrapper -->
+    <div class="main-content hidden">
+        <div id="toast-container"></div>
+
+        <div class="container">
+            <div class="action-bar no-print">
+                <button id="theme-toggle" class="action-btn" title="گوهورینا روکارى" aria-label="گوهورینا روکارى"><svg class="sun-icon" viewBox="0 0 24 24"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.64 5.64c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41l1.06 1.06c.39.39 1.02.39 1.41 0s.39-1.02 0-1.41L5.64 5.64zm12.73 12.73c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41l1.06 1.06c.39.39 1.02.39 1.41 0 .39-.39.39-1.02 0-1.41l-1.06-1.06zM18.36 5.64c.39-.39.39-1.02 0-1.41-.39-.39-1.02-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.02 0 1.41s1.02.39 1.41 0l1.06-1.06zm-12.73 12.73c.39-.39.39-1.02 0-1.41-.39-.39-1.02-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.02 0 1.41s1.02.39 1.41 0l1.06-1.06z"></path></svg><svg class="moon-icon" viewBox="0 0 24 24"><path d="M12.3 4.9c.4-.2.6-.7.4-1.1-.2-.4-.7-.6-1.1-.4C7.2 5.4 4 9.2 4 13.5 4 19.1 8.9 24 14.5 24c4.3 0 8.1-3.2 10.1-7.5.2-.4 0-.9-.4-1.1s-.9-.1-1.1.2c-1.5 2.5-4.2 4.1-7.2 4.1-4.7 0-8.5-3.8-8.5-8.5 0-3 1.5-5.7 4-7.3z"></path></svg></button>
+                <div class="dropdown">
+                    <button id="actionsMenuBtn" class="action-btn btn-main-menu">کردارەکان <svg viewBox="0 0 24 24" style="width:16px;height:16px;"><path d="M7 10l5 5 5-5z"></path></svg></button>
+                    <div id="actionsDropdownContent" class="dropdown-content">
+                        <button id="newPlanBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 14h-2v-2h2v2zm0-4h-2V9h2v3zm-1-4.5L18.5 9H13V3.5z"></path></svg>پلانا نوى</button>
+                        <button id="archiveBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V6h5.17l2 2H20v10z"></path></svg>ئەرشیف</button>
+                        <button id="saveLocalBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M17 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7l-4-4zm2 16H5V5h11.17L19 7.83V19zM12 18c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zM15 9H5V5h10v4z"></path></svg>خەزنکرن</button>
+                        <button id="saveImgBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"></path></svg>وێنە (PNG)</button>
+                        <button id="printBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"></path></svg>چاپکرن</button>
+                        <button id="saveFileBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zM5 20V4h9v5h5v11H5zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"></path></svg> فایل (JSON)</button>
+                        <button id="loadFileBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"></path></svg>بارکرن ژ فایلێ</button>
+                    </div>
+                </div>
+                 <button id="toggleSectionsBtn" class="action-btn" title="کرنەڤە/گرن" aria-label="کرنەڤە یان گرتنا هەمی پشکان"><svg viewBox="0 0 24 24"><path d="M3,13H15V11H3M3,6V8H21V6M3,18H9V16H3V18Z"></path></svg><span>کرنەڤا هەمییان</span></button>
+                <input type="file" id="file-input" accept=".json">
+                <span id="autosave-status"></span>
+            </div>
+
+            <div id="planSheet" class="plan-sheet">
+                <header class="plan-header">
+                    <input type="text" id="planTitle" value="پلانا روژانە یا خواندنێ">
+                    <input type="text" id="schoolName" value="قوتابخانا ... يا بنەرەت">
+                </header>
+
+                <form id="lessonPlanForm" autocomplete="off">
+                    <input type="hidden" id="current_plan_id">
+                    
+                    <section class="section" id="section_main_info"><button type="button" class="section-header"><h2>پێزانینێن سه‌ره‌كی</h2><svg class="chevron-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" /></svg></button><div class="section-content"><div class="info-grid"><div class="form-group"><label for="teacher_name">ماموستا:</label><input type="text" id="teacher_name"></div><div class="form-group"><label for="subject">بابەت:</label><input type="text" id="subject"></div><div class="form-group"><label for="supervisor_name">رێڤەبەر:</label><input type="text" id="supervisor_name"></div><div class="form-group"><label for="class_supervisor">سەرپەرشت:</label><input type="text" id="class_supervisor"></div></div></div></section>
+                    
+                    <section class="section" id="section_schedule"><button type="button" class="section-header"><h2>خشتێ خواندنێ</h2><svg class="chevron-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" /></svg></button><div class="section-content"><table><thead><tr><th style="width: 30px;" class="no-print"></th><th>پول</th><th>هوبا</th><th>رێکەفت</th><th>بابەت</th></tr></thead><tbody id="scheduleTableBody"></tbody></table><div style="text-align: left; margin-top: 5px;" class="no-print"><button id="addRowBtn" type="button" class="table-actions btn-add-row" title="رێزەکا نوی زێدەبکە" aria-label="رێزەکا نوی زێدەبکە"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"></path></svg></button></div></div></section>
+                    
+                    <section class="section" id="section_objective"><button type="button" class="section-header"><h2>ئارمانجێن وانەیێ</h2><svg class="chevron-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" /></svg></button><div class="section-content"><div class="form-group"><label for="lesson_objective" class="sr-only">ئارمانجێن وانەیێ</label><textarea id="lesson_objective" class="auto-resize-textarea" rows="1" placeholder="..."></textarea></div></div></section>
+                    
+                    <section class="section" id="section_methods"><button type="button" class="section-header"><h2>رێکێن وانەگوتنێ</h2><svg class="chevron-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" /></svg></button><div class="section-content"><div class="checkbox-grid" id="teaching_methods"><label class="checkbox-item"><input type="checkbox" name="method" value="play">یاریکرن</label><label class="checkbox-item"><input type="checkbox" name="method" value="socratic">سوقراتى</label><label class="checkbox-item"><input type="checkbox" name="method" value="thinking">ن. هزری</label><label class="checkbox-item"><input type="checkbox" name="method" value="singapore">سینگاپوری</label><label class="checkbox-item"><input type="checkbox" name="method" value="verbal">ن. زاراڤان</label><label class="checkbox-item"><input type="checkbox" name="method" value="kwl">KWL</label><label class="checkbox-item"><input type="checkbox" name="method" value="hexagon">شەش گوشەیی</label><label class="checkbox-item"><input type="checkbox" name="method" value="hafftaman">هەڤتە مەن</label><label class="checkbox-item"><input type="checkbox" name="method" value="puzzle">پەزڵ</label><label class="checkbox-item"><input type="checkbox" name="method" value="evidence">بەلگەیی</label></div><div class="form-group" style="margin-top: 8px;"><label for="other_method" class="sr-only">رێکەکا دى:</label><input type="text" id="other_method" placeholder="رێکەکا دى بنڤیسە..."></div></div></section>
+                    
+                    <section class="section" id="section_tools"><button type="button" class="section-header"><h2>کەرەستێن فێرکرنێ</h2><svg class="chevron-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" /></svg></button><div class="section-content"><div class="checkbox-grid" id="learning_tools"><label class="checkbox-item"><input type="checkbox" name="tool" value="book">پەرتوک</label><label class="checkbox-item"><input type="checkbox" name="tool" value="poster">پوستەر</label><label class="checkbox-item"><input type="checkbox" name="tool" value="pen">پێنوس</label><label class="checkbox-item"><input type="checkbox" name="tool" value="body_language">زمانی جەستەیی</label><label class="checkbox-item"><input type="checkbox" name="tool" value="colored_paper">بەرپەر</label><label class="checkbox-item"><input type="checkbox" name="tool" value="science">گ. زانستی</label><label class="checkbox-item"><input type="checkbox" name="tool" value="map">نەخشە</label><label class="checkbox-item"><input type="checkbox" name="tool" value="student">قوتابی</label><label class="checkbox-item"><input type="checkbox" name="tool" value="whiteboard">تەختێ سپی</label><label class="checkbox-item"><input type="checkbox" name="tool" value="audio">دەنگ</label><label class="checkbox-item"><input type="checkbox" name="tool" value="field_visit">سەرەدان</label><label class="checkbox-item"><input type="checkbox" name="tool" value="video">ڤیدیو</label><label class="checkbox-item"><input type="checkbox" name="tool" value="datashow">داتاشو</label><label class="checkbox-item"><input type="checkbox" name="tool" value="special_questions">پسیار</label><label class="checkbox-item"><input type="checkbox" name="tool" value="internet">ئينترنێت</label><label class="checkbox-item"><input type="checkbox" name="tool" value="group">گوروپ</label></div><div class="form-group" style="margin-top: 8px;"><label for="other_tool" class="sr-only">کەرەستەکێ دى:</label><input type="text" id="other_tool" placeholder="کەرەستەکێ دى بنڤیسە..."></div></div></section>
+                    
+                    <section class="section" id="section_activities"><button type="button" class="section-header"><h2>شلوڤەکرنا چالاکی و ئەرکان</h2><svg class="chevron-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" /></svg></button><div class="section-content"><div class="info-grid" style="grid-template-columns: 1fr 1fr;"><div class="form-group"><label for="introduction">دەستپێک (٢-٥ خولەک):</label><textarea id="introduction" class="auto-resize-textarea" rows="1" placeholder="..."></textarea></div><div class="form-group"><label for="review">پێداچوون (٣-٥ خولەک):</label><textarea id="review" class="auto-resize-textarea" rows="1" placeholder="..."></textarea></div></div><div class="form-group"><label for="main_activity">چالاکیا سەرەکی (٢٥-٣٠ خولەک):</label><textarea id="main_activity" class="auto-resize-textarea" rows="3" placeholder="..."></textarea></div><div class="form-group"><label for="homework">ئەرکێ ماڵێ (٢-٣ خولەک):</label><textarea id="homework" class="auto-resize-textarea" rows="1" placeholder="..."></textarea></div></div></section>
+                    
+                    <section class="section no-print" id="section_notes"><button type="button" class="section-header"><h2>تێبینیێن تایبەت (بۆ ماموستای / ناهێتە چاپکرن)</h2><svg class="chevron-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" /></svg></button><div class="section-content"><div class="form-group"><label for="private_notes" class="sr-only">تێبینیێن تایبەت</label><textarea id="private_notes" class="auto-resize-textarea" rows="2" placeholder="ل ڤێرە تێبینیێن خو بنڤیسە..."></textarea></div></div></section>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Modals -->
+        <div id="archiveModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="archiveModalTitle"><div class="modal-content"><div class="modal-header"><h2 id="archiveModalTitle">ئەرشیف</h2><button class="modal-close-btn" aria-label="گرتنا پەنجەرێ">&times;</button></div><div class="modal-body"><ul id="archiveList"></ul></div></div></div>
+        <div id="confirmModal" class="modal-overlay" role="alertdialog" aria-modal="true" aria-labelledby="confirmModalTitle"><div class="modal-content" style="max-width: 450px;"><div class="modal-header"><h2 id="confirmModalTitle">پشتراستکرن</h2><button class="modal-close-btn" aria-label="گرتنا پەنجەرێ">&times;</button></div><div class="modal-body"><p id="confirmModalText"></p></div><div class="modal-footer"><button id="confirmModalCancel" class="action-btn">نەخێر</button><button id="confirmModalOk" class="action-btn btn-main-menu" style="background-color: var(--danger-color); border-color: var(--danger-color);">بەلێ</button></div></div></div>
+        <div id="promptModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="promptModalTitle"><div class="modal-content" style="max-width: 450px;"><div class="modal-header"><h2 id="promptModalTitle"></h2><button class="modal-close-btn" aria-label="گرتنا پەنجەرێ">&times;</button></div><div class="modal-body"><div class="form-group"><label for="promptModalInput" class="sr-only">ناڤێ پلانێ</label><input type="text" id="promptModalInput"></div></div><div class="modal-footer"><button id="promptModalCancel" class="action-btn">نەخێر</button><button id="promptModalOk" class="action-btn btn-main-menu">پشتراستکرن</button></div></div></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
