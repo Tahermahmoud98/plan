@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="pwaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#pwaGrad)"/>
+  <circle cx="256" cy="180" r="85" fill="url(#accentGrad)"/>
+  <text x="256" y="200" font-family="'Noto Kufi Arabic', Arial, sans-serif" font-weight="bold" font-size="70" fill="#ffffff" text-anchor="middle">TM</text>
+  <path d="M 120 320 C 180 290, 240 310, 256 330 C 272 310, 332 290, 392 320 L 392 410 C 332 380, 272 400, 256 420 C 240 400, 180 380, 120 410 Z" fill="#ffffff" opacity="0.9"/>
+  <line x1="256" y1="330" x2="256" y2="420" stroke="#1e293b" stroke-width="4"/>
+  <text x="256" y="470" font-family="'Noto Kufi Arabic', Arial, sans-serif" font-weight="bold" font-size="34" fill="#ffffff" text-anchor="middle">پلانا روژانە</text>
+</svg>

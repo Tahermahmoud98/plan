@@ -659,6 +659,41 @@
         });
     };
     
+    // Service Worker & PWA Installation Logic
+    let deferredPrompt;
+    const registerPWA = () => {
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then((reg) => console.log('PWA ServiceWorker registered:', reg.scope))
+                    .catch((err) => console.log('ServiceWorker error:', err));
+            });
+        }
+
+        const installBtn = document.getElementById('pwa-install-btn');
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            if (installBtn) installBtn.style.display = 'inline-flex';
+        });
+
+        if (installBtn) {
+            installBtn.addEventListener('click', async () => {
+                if (deferredPrompt) {
+                    deferredPrompt.prompt();
+                    const { outcome } = await deferredPrompt.userChoice;
+                    if (outcome === 'accepted') {
+                        showToast('تـم تثبـيت التطبيـق بنجـاح!', 'success');
+                        installBtn.style.display = 'none';
+                    }
+                    deferredPrompt = null;
+                } else {
+                    showToast('لتثبيت التطبيق: من قائمة المتصفح (⋮) اختر "إضافة إلى الشاشة الرئيسية" أو "تثبيت التطبيق"', 'info');
+                }
+            });
+        }
+    };
+
     document.addEventListener('DOMContentLoaded', () => {
         handlePreloader();
         applySavedTheme();
@@ -666,6 +701,7 @@
         clearForm();
         checkAutosave();
         loadCollapsedState();
+        registerPWA();
         dom.allTextareas.forEach(updatePrintableContent);
     });
 })();
