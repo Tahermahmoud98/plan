@@ -26,6 +26,7 @@
         archiveList: document.getElementById('archiveList'),
         confirmModal: document.getElementById('confirmModal'),
         promptModal: document.getElementById('promptModal'),
+        themeModal: document.getElementById('themeModal'),
         actionsDropdown: document.getElementById("actionsDropdownContent"),
         toastContainer: document.getElementById('toast-container'),
         allTextareas: document.querySelectorAll('.auto-resize-textarea'),
@@ -340,13 +341,208 @@
         }
     };
 
+    const themesList = [
+        {
+            catId: "default",
+            group: "الرئيسي والداكن",
+            items: [
+                { id: "light", name: "الافتراضي الرئيسي", color: "#3498db", secColor: "#2c3e50" },
+                { id: "dark", name: "الثيم الليلي", color: "#1a202c", secColor: "#2d3748" }
+            ]
+        },
+        {
+            catId: "nature",
+            group: "🌿 طبيعة وأعشاب (Nature & Sage)",
+            items: [
+                { id: "sage-green", name: "مريمية هادئة", color: "#52796f", secColor: "#354f52" },
+                { id: "soft-mint", name: "نعناع ناعم", color: "#457b9d", secColor: "#1d3557" },
+                { id: "olive-branch", name: "غصن زيتون", color: "#6b705c", secColor: "#3f4238" },
+                { id: "forest-mist", name: "ضباب الغابة", color: "#3d5a80", secColor: "#293241" },
+                { id: "spring-leaf", name: "ورقة الربيع", color: "#588157", secColor: "#3a5a40" },
+                { id: "eucalyptus", name: "يوكاليپتوس", color: "#4a7c59", secColor: "#2b4c36" },
+                { id: "moss-stone", name: "حجر الحزاز", color: "#656d4a", secColor: "#414833" },
+                { id: "bamboo-pale", name: "خيزران باهت", color: "#78853f", secColor: "#4a5421" },
+                { id: "tea-green", name: "شاي أخضر", color: "#557a55", secColor: "#344e34" },
+                { id: "pine-needle", name: "إبر الصنوبر", color: "#386641", secColor: "#1b4332" }
+            ]
+        },
+        {
+            catId: "sky",
+            group: "🌊 بحار وسماء (Sky & Ocean)",
+            items: [
+                { id: "sky-blue", name: "سماء هادئة", color: "#4a90e2", secColor: "#2c5282" },
+                { id: "ocean-breeze", name: "نسيم المحيط", color: "#3a7ca5", secColor: "#16425b" },
+                { id: "slate-blue", name: "أزرق صلب", color: "#486581", secColor: "#243b53" },
+                { id: "soft-denim", name: "جينز ناعم", color: "#5c6b73", secColor: "#253238" },
+                { id: "cloud-grey", name: "غيم رمادي", color: "#627d98", secColor: "#334e68" },
+                { id: "cyan-mist", name: "سوان ضبابي", color: "#3b8296", secColor: "#1d4d5a" },
+                { id: "navy-light", name: "كحلي فاتح", color: "#335c67", secColor: "#1e383f" },
+                { id: "arctic-ice", name: "جليد القطب", color: "#4682b4", secColor: "#264653" },
+                { id: "lagoon-soft", name: "بحيرة ناعمة", color: "#2a9d8f", secColor: "#1d6a61" },
+                { id: "twilight-sky", name: "شفق سماوي", color: "#4357ad", secColor: "#283468" }
+            ]
+        },
+        {
+            catId: "floral",
+            group: "🌸 زهور ولطائف (Floral & Pastel)",
+            items: [
+                { id: "dusty-rose", name: "وردي غباري", color: "#9e5a6c", secColor: "#5c323e" },
+                { id: "soft-lavender", name: "خزامى ناعم", color: "#7b68ee", secColor: "#483d8b" },
+                { id: "blush-pink", name: "بلش وردي", color: "#b56576", secColor: "#6d3b45" },
+                { id: "mauve-mist", name: "موف ضبابي", color: "#88607e", secColor: "#50374a" },
+                { id: "plum-soft", name: "برقوق ناعم", color: "#725176", secColor: "#443047" },
+                { id: "heather-purple", name: "بنفسجي هادئ", color: "#6b5b95", secColor: "#3f3558" },
+                { id: "peach-cream", name: "خوخي كريمي", color: "#b06d50", secColor: "#6b3e2b" },
+                { id: "wild-orchid", name: "أوركيد بري", color: "#8e4a77", secColor: "#542b47" },
+                { id: "sweet-violet", name: "بنفسج ناعم", color: "#5e5061", secColor: "#362e38" },
+                { id: "coral-soft", name: "مرجاني باهت", color: "#a85d56", secColor: "#663530" }
+            ]
+        },
+        {
+            catId: "earth",
+            group: "🍂 أرض ورمال (Earth & Sand)",
+            items: [
+                { id: "warm-sand", name: "رمل دافئ", color: "#8c6d58", secColor: "#523f33" },
+                { id: "terracotta-pale", name: "فخار باهت", color: "#9d5c4d", secColor: "#5d342a" },
+                { id: "taupe-soft", name: "توب هادئ", color: "#7d6e63", secColor: "#493f38" },
+                { id: "warm-beige", name: "بيج دافئ", color: "#8a7968", secColor: "#52473c" },
+                { id: "coffee-latte", name: "لاتيه قهوة", color: "#7f6a5b", secColor: "#4a3d34" },
+                { id: "clay-earth", name: "طين أرضي", color: "#8d5b4c", secColor: "#52342b" },
+                { id: "cinnamon-soft", name: "دارسين ناعم", color: "#965737", secColor: "#5b331f" },
+                { id: "amber-gold", name: "عنبر خفيف", color: "#9e7832", secColor: "#5d461c" },
+                { id: "oak-wood", name: "خشب البلوط", color: "#6e5a47", secColor: "#403429" },
+                { id: "chestnut-pale", name: "کستناء باهت", color: "#7a4e3a", secColor: "#472d21" }
+            ]
+        },
+        {
+            catId: "slate",
+            group: "🩶 رماديات متناسقة (Monochrome & Slate)",
+            items: [
+                { id: "slate-grey", name: "صلب رمادي", color: "#52606d", secColor: "#323f4b" },
+                { id: "charcoal-light", name: "فحم خفيف", color: "#4a5568", secColor: "#2d3748" },
+                { id: "silver-stone", name: "حجر فضي", color: "#64748b", secColor: "#334155" },
+                { id: "smoke-grey", name: "دخاني ناعم", color: "#5f6c7b", secColor: "#36414e" },
+                { id: "graphite-soft", name: "غرافيت هادئ", color: "#485460", secColor: "#1e272e" },
+                { id: "steel-cool", name: "حديد بارد", color: "#516273", secColor: "#2c3846" },
+                { id: "pebble-grey", name: "حصى رمادي", color: "#6c757d", secColor: "#343a40" },
+                { id: "industrial-slate", name: "صخور إندستريال", color: "#3d4852", secColor: "#22292f" },
+                { id: "monochrome-soft", name: "أحادي ناعم", color: "#434955", secColor: "#252830" },
+                { id: "neutral-minimal", name: "حيادي مبسط", color: "#57606f", secColor: "#2f3542" }
+            ]
+        }
+    ];
+
+    let currentActiveTab = 'all';
+    let currentSearchQuery = '';
+
+    const renderThemeTabs = () => {
+        const tabsContainer = document.getElementById('themeTabs');
+        if (!tabsContainer) return;
+
+        const categories = [
+            { id: 'all', name: 'هەمی (52)' },
+            { id: 'default', name: 'سەرەکی' },
+            { id: 'nature', name: '🌿 سروشت' },
+            { id: 'sky', name: '🌊 دەریا و ئاسمان' },
+            { id: 'floral', name: '🌸 گوڵ' },
+            { id: 'earth', name: '🍂 ئاخ و عەرد' },
+            { id: 'slate', name: '🩶 ڕەساسی' }
+        ];
+
+        tabsContainer.innerHTML = categories.map(cat => 
+            `<button class="theme-tab-btn ${currentActiveTab === cat.id ? 'active' : ''}" data-tab="${cat.id}">${cat.name}</button>`
+        ).join('');
+
+        tabsContainer.querySelectorAll('.theme-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                currentActiveTab = btn.dataset.tab;
+                renderThemeTabs();
+                renderThemePicker();
+            });
+        });
+    };
+
+    const renderThemePicker = () => {
+        const modalBody = document.getElementById('themeModalBody');
+        if (!modalBody) return;
+        const currentTheme = dom.html.getAttribute('data-theme') || 'light';
+        const query = currentSearchQuery.trim().toLowerCase();
+
+        let html = '';
+        let totalVisible = 0;
+
+        themesList.forEach(group => {
+            if (currentActiveTab !== 'all' && group.catId !== currentActiveTab) return;
+
+            const matchingItems = group.items.filter(item => 
+                !query || item.name.toLowerCase().includes(query) || group.group.toLowerCase().includes(query)
+            );
+
+            if (matchingItems.length > 0) {
+                totalVisible += matchingItems.length;
+                html += `<div class="theme-category">
+                    <div class="theme-category-title">${group.group}</div>
+                    <div class="theme-grid">`;
+                
+                matchingItems.forEach(t => {
+                    const isActive = currentTheme === t.id ? 'active' : '';
+                    const secBg = t.secColor || t.color;
+                    html += `<div class="theme-card ${isActive}" data-theme-id="${t.id}">
+                        <span class="active-badge"><i class="fas fa-check"></i></span>
+                        <div class="theme-swatches-wrapper">
+                            <span class="theme-swatch-main" style="background-color: ${t.color};"></span>
+                            <span class="theme-swatch-sec" style="background-color: ${secBg};"></span>
+                        </div>
+                        <span class="theme-card-name">${t.name}</span>
+                    </div>`;
+                });
+                
+                html += `</div></div>`;
+            }
+        });
+
+        if (totalVisible === 0) {
+            html = `<div style="text-align: center; padding: 40px; color: var(--muted-text-color);">
+                <i class="fas fa-search" style="font-size: 2rem; margin-bottom: 10px; opacity: 0.5;"></i>
+                <p>چ ثيم ب ڤى ناڤى نەهاتن لیدیتن.</p>
+            </div>`;
+        }
+
+        modalBody.innerHTML = html;
+
+        modalBody.querySelectorAll('.theme-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const selectedTheme = card.dataset.themeId;
+                setTheme(selectedTheme);
+                renderThemePicker();
+                closeModal(dom.themeModal);
+                showToast(`ثيم المختار: ${card.querySelector('.theme-card-name').textContent}`, 'info');
+            });
+        });
+    };
+
+    const setupThemeSearch = () => {
+        const searchInput = document.getElementById('themeSearchInput');
+        if (searchInput) {
+            searchInput.addEventListener('input', (e) => {
+                currentSearchQuery = e.target.value;
+                renderThemePicker();
+            });
+        }
+    };
+
+    const setTheme = (themeId) => {
+        dom.html.setAttribute('data-theme', themeId);
+        localStorage.setItem(config.keys.theme, themeId);
+    };
+
     const toggleTheme = () => {
-        const newTheme = dom.html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-        dom.html.setAttribute('data-theme', newTheme);
-        localStorage.setItem(config.keys.theme, newTheme);
+        const currentTheme = dom.html.getAttribute('data-theme');
+        const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+        setTheme(newTheme);
     };
     const applySavedTheme = () => {
-        dom.html.setAttribute('data-theme', localStorage.getItem(config.keys.theme) || 'light');
+        setTheme(localStorage.getItem(config.keys.theme) || 'light');
     };
 
     const saveCollapsedState = () => {
@@ -435,8 +631,14 @@
         document.getElementById('archiveBtn').addEventListener('click', () => { renderArchive(); openModal(dom.archiveModal); });
 
         document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
+        document.getElementById('theme-selector-btn').addEventListener('click', () => {
+            renderThemeTabs();
+            renderThemePicker();
+            setupThemeSearch();
+            openModal(dom.themeModal);
+        });
         
-        [dom.archiveModal, dom.confirmModal, dom.promptModal].forEach(modal => {
+        [dom.archiveModal, dom.confirmModal, dom.promptModal, dom.themeModal].forEach(modal => {
             modal.querySelector('.modal-close-btn').addEventListener('click', () => closeModal(modal));
             modal.addEventListener('click', (e) => { if(e.target === modal) closeModal(modal); });
         });
