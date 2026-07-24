@@ -1,9 +1,11 @@
-const CACHE_NAME = 'plan-pwa-v1';
+const CACHE_NAME = 'plan-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './script.js',
+  './security.js',
+  './firebase-config.js',
   './manifest.json',
   './icon.svg'
 ];
