@@ -197,8 +197,12 @@
             lbl_gemini_key: "کلیلێ API یێ Gemini (ئارەزوومەندانە):",
             ph_gemini_key: "کلیلێ ل ڤێرە بچسبینە...",
             link_get_key: "دەستکەفتنا کلیلەکا خۆڕایی ژ لایێ گوگل ڤە",
-            chk_use_gemini: "چالاککرنا دۆخێ سەر هێڵ (ژیرییا ڕاستەقینە)",
-            lbl_gemini_settings: "ڕێکخستنێن ژیرییا Gemini 🔑"
+            lbl_gemini_settings: "ڕێکخستنێن ژیرییا Gemini 🔑",
+            lbl_gemini_app_link: "📱 بكارئینانا بەرنامێ Gemini بۆ مۆبایلێ/گەڕۆکێ (بێ کلیلا API)",
+            desc_gemini_app: "ئەگەر کلیلا API ل دەف تە نەبیت، تو دشێی بابەتێ پلانێ بنڤیسی و فەرمانا ژیر کۆپی بکەی و ل بەرنامێ Gemini یێ مۆبایلا خۆ بدەی، پاشان وەڵامێ کۆپی بکەی و ل ڤێرە دابنەی دا کو پلان ب تەمامی بهێتە پرکرن!",
+            btn_copy_prompt: "١. کۆپیکردنا فەرمانا زیرەک و ڤەکرنا بەرنامێ Gemini",
+            lbl_paste_gemini: "٢. بەرسڤا وەرگرتی ژ Gemini ل ڤێرە دابنە (Paste):",
+            btn_apply_paste: "٣. جێبەجێکرنا پلانا وەرگرتی"
         },
         ckb: {
             name: "سۆرانی",
@@ -344,8 +348,12 @@
             lbl_gemini_key: "کلیلەی API یی Gemini (ئارەزوومەندانە):",
             ph_gemini_key: "کلیلەکە لێرە بچسپێنە...",
             link_get_key: "دەستکەوتنی کلیلێکی خۆڕایی لە لایەن گووگڵەوە",
-            chk_use_gemini: "چالاککردنی دۆخی سەر هێڵ (ژیریی ڕاستەقینە)",
-            lbl_gemini_settings: "ڕێکخستنەکانی ژیریی Gemini 🔑"
+            lbl_gemini_settings: "ڕێکخستنەکانی ژیریی Gemini 🔑",
+            lbl_gemini_app_link: "📱 بەکارهێنانی بەرنامەی Gemini بۆ مۆبایل/وێبگەڕ (بێ کلیلی API)",
+            desc_gemini_app: "ئەگەر کلیلی APIت نییە، دەتوانیت بابەتی پلانەکە بنووسیت و فەرمانی ژیر کۆپی بکەیت و لە بەرنامەی Geminiی مۆبایلەکەتدا لکی بدەیت، پاشان وەڵامەکەی کۆپی بکەیت و لێرەدا دایبنێیت بۆ پڕکردنەوەی پلانەکە!",
+            btn_copy_prompt: "١. کۆپیکردنی فەرمانی زیرەک و کردنەوەی بەرنامەی Gemini",
+            lbl_paste_gemini: "٢. وەڵامی وەرگیراو لە Gemini لێرەدا دابنێ (Paste):",
+            btn_apply_paste: "٣. جێبەجێکردنی پلانی وەرگیراو"
         },
         ar: {
             name: "العربية",
@@ -491,8 +499,12 @@
             lbl_gemini_key: "مفتاح API لـ Gemini (اختياري):",
             ph_gemini_key: "الصق مفتاح Gemini هنا...",
             link_get_key: "الحصول على مفتاح مجاني من جوجل",
-            chk_use_gemini: "تفعيل الوضع المتصل (ذكاء حقيقي)",
-            lbl_gemini_settings: "إعدادات ذكاء Gemini 🔑"
+            lbl_gemini_settings: "إعدادات ذكاء Gemini 🔑",
+            lbl_gemini_app_link: "📱 استخدام تطبيق Gemini للهاتف/المتصفح (بدون كود API)",
+            desc_gemini_app: "إذا لم يكن لديك مفتاح API، يمكنك نسخ نص التوجيه الذكي المولد تلقائياً ولصقه في تطبيق Gemini في هاتفك أو المتصفح، ثم نسخ النتيجة ولصقها هنا لتعبئة الخطة فوراً!",
+            btn_copy_prompt: "١. نسخ التوجيه الذكي وفتح تطبيق Gemini",
+            lbl_paste_gemini: "٢. ألصق النتيجة المستلمة من تطبيق Gemini هنا:",
+            btn_apply_paste: "٣. تطبيق الخطة المنسوخة"
         },
         en: {
             name: "English",
@@ -638,8 +650,12 @@
             lbl_gemini_key: "Gemini API Key (Optional):",
             ph_gemini_key: "Paste your Gemini API key here...",
             link_get_key: "Get a free API key from Google AI Studio",
-            chk_use_gemini: "Enable Online Mode (Real AI)",
-            lbl_gemini_settings: "Gemini AI Settings 🔑"
+            lbl_gemini_settings: "Gemini AI Settings 🔑",
+            lbl_gemini_app_link: "📱 Use Gemini Mobile App / Web (No API Key)",
+            desc_gemini_app: "If you do not have an API key, you can copy the auto-generated smart prompt, paste it in the Gemini mobile app or web, and then copy the response and paste it here to populate your plan instantly!",
+            btn_copy_prompt: "1. Copy Smart Prompt & Open Gemini App",
+            lbl_paste_gemini: "2. Paste the response received from Gemini here:",
+            btn_apply_paste: "3. Apply Pasted Plan"
         }
     };
 
@@ -1948,6 +1964,96 @@
             localStorage.setItem(config.keys.geminiApiKey, e.target.value.trim());
         });
 
+        document.getElementById('copyAiPromptBtn')?.addEventListener('click', () => {
+            const topic = document.getElementById('aiTopicInput').value.trim();
+            if (!topic) {
+                const msgs = {
+                    ku: 'هیڤیدارین ناڤێ بابەتێ بنڤیسە بەری کۆپیکردنا فەرمانێ.',
+                    ckb: 'تکایە ناوی بابەتەکە بنووسە پێش کۆپیکردنی فەرمانەکە.',
+                    ar: 'يرجى كتابة عنوان الموضوع قبل نسخ التوجيه.',
+                    en: 'Please write a topic name before copying the prompt.'
+                };
+                showToast(msgs[currentLang] || msgs.ku, 'error');
+                return;
+            }
+            const subject = document.getElementById('aiSubjectSelect').value;
+            const grade = document.getElementById('aiGradeSelect').value;
+            const prompt = compileAIPrompt(topic, subject, grade, currentLang);
+            
+            navigator.clipboard.writeText(prompt).then(() => {
+                const toastMsgs = {
+                    ku: 'تێکستێ فەرمانا زیرەک هاتە کۆپیکرن! دێ بەرنامێ Gemini ڤەبیت نوکە.',
+                    ckb: 'دەقی فەرمانی زیرەک کۆپی کرا! ئێستا بەرنامەی Gemini دەکرێتەوە.',
+                    ar: 'تم نسخ نص التوجيه الذكي بنجاح! سيتم فتح موقع/تطبيق Gemini الآن.',
+                    en: 'Smart prompt copied to clipboard! Gemini will open now.'
+                };
+                showToast(toastMsgs[currentLang] || toastMsgs.ku, 'success');
+                setTimeout(() => {
+                    window.open('https://gemini.google.com/', '_blank');
+                }, 1000);
+            }).catch(err => {
+                showToast('Failed to copy to clipboard', 'error');
+            });
+        });
+
+        document.getElementById('applyPastedPlanBtn')?.addEventListener('click', () => {
+            const pasteArea = document.getElementById('aiPasteArea');
+            if (!pasteArea) return;
+            let text = pasteArea.value.trim();
+            if (!text) {
+                const msgs = {
+                    ku: 'هیڤیدارین ئەنجامێ وەرگرتی ل ڤێرە دابنێ (Paste).',
+                    ckb: 'تکایە وەڵامە وەرگیراوەکە لێرەدا دابنێ.',
+                    ar: 'يرجى لصق النتيجة المستلمة أولاً.',
+                    en: 'Please paste the received response first.'
+                };
+                showToast(msgs[currentLang] || msgs.ku, 'error');
+                return;
+            }
+
+            if (text.startsWith('```')) {
+                text = text.replace(/^```json/, '').replace(/```$/, '').trim();
+            }
+
+            try {
+                const plan = JSON.parse(text);
+                const formattedPlan = {
+                    objective: plan.objective || '',
+                    intro: plan.intro || '',
+                    review: plan.review || '',
+                    activity: plan.activity || '',
+                    homework: plan.homework || '',
+                    methods: Array.isArray(plan.methods) ? plan.methods : [],
+                    tools: Array.isArray(plan.tools) ? plan.tools : []
+                };
+
+                const subject = document.getElementById('aiSubjectSelect').value;
+                const grade = document.getElementById('aiGradeSelect').value;
+                const topic = document.getElementById('aiTopicInput').value.trim();
+
+                populateLessonPlanUI(formattedPlan, topic, subject, grade);
+                closeModal(document.getElementById('aiModal'));
+                pasteArea.value = '';
+                
+                const msgs = {
+                    ku: 'ژیرییا دەستکرد پلان ب سەرکەفتیانە دروست کر! 🪄✨',
+                    ckb: 'ژیریی دەستکرد پلان بە سەرکەوتوویی دروست کرد! 🪄✨',
+                    ar: 'تم تطبيق الخطة بنجاح من الاستجابة المنسوخة! 🪄✨',
+                    en: 'Plan successfully applied from pasted response! 🪄✨'
+                };
+                showToast(msgs[currentLang] || msgs.ku, 'success');
+            } catch (err) {
+                const msgs = {
+                    ku: 'شلوڤەکرنا دەقی ب سەرنەکەفت! تكايه دڵنیابە کو وەڵام ب شێوازێ JSON هاتیە کۆپیکرن ب دروستی.',
+                    ckb: 'شیکردنەوەی دەقەکە سەرکەوتوو نەبوو! تکایە دڵنیابە لە کۆپیکردنی وەڵامەکە بە شێوازی JSON بە دروستی.',
+                    ar: 'فشل تحليل النص! يرجى التأكد من نسخ النتيجة بصيغة JSON كاملة وبشكل صحيح.',
+                    en: 'Failed to parse JSON content! Please make sure you copied the valid JSON output from Gemini.'
+                };
+                showToast(msgs[currentLang] || msgs.ku, 'error');
+                console.error(err);
+            }
+        });
+
         document.getElementById('generateAiPlanBtn')?.addEventListener('click', runLocalAIGenerator);
 
         // --- Voice Dictation Trigger Event ---
@@ -2038,18 +2144,7 @@
         }, 300);
     };
 
-    const runGeminiAIGenerator = (topic, subjectKey, grade, apiKey) => {
-        const generateBtn = document.getElementById('generateAiPlanBtn');
-        const loadingContainer = document.getElementById('aiLoadingContainer');
-        const progressBar = document.getElementById('aiProgressBar');
-        const statusText = document.getElementById('aiStatusText');
-
-        if (generateBtn) generateBtn.disabled = true;
-        if (loadingContainer) loadingContainer.style.display = 'block';
-        if (progressBar) progressBar.style.width = '10%';
-
-        const currentLang = window.currentLang || 'ku';
-
+    const compileAIPrompt = (topic, subjectKey, grade, currentLang) => {
         const langNames = {
             ku: 'Kurdish (Badini dialect using standard Kurdish Arabic alphabet)',
             ckb: 'Kurdish (Sorani dialect using standard Kurdish Arabic alphabet)',
@@ -2083,6 +2178,63 @@
         };
         const subjectName = subjectNames[subjectKey] || subjectKey;
 
+        let curriculumContext = '';
+        if (subjectKey === 'math' && grade === '5') {
+            curriculumContext = `\n\nIMPORTANT CURRICULUM CONTEXT:\nThe user is teaching Mathematics Grade 5. The official textbook is "Mathematics for All, Grade 5 Basic, Part 2" (بيركاری بۆ هەمووان، پۆلا پێنجێ بنەڕەتی، پەرتووکا قوتابی، پشکادوو). Here are the official chapters/topics covered in this textbook:\n- Unit 1: Numbers Theory (Divisibility, Least Common Multiple - LCM, Greatest Common Factor - GCF, Exponent Form, Evaluate Exponents)\n- Unit 2: Fractions and Mixed Numbers (Fractions and Decimals, Simplest Form, Ordering Fractions, Mixed Numbers)\n- Unit 3: Fractions Operations (Adding & Subtracting Fractions, Common Denominators, Adding & Subtracting Mixed Numbers, Multiplying Natural Numbers by Fractions, Multiplying Fractions)\n- Unit 4: Geometry (Measuring Angles, Circles, Quadrilaterals, Transformations, Solid Figures)\n- Unit 5: Measure (Perimeter, Circumference, Area of Triangles & Parallelograms, Mass, Capacity, Volume)\nEnsure that your generated lesson plan aligns perfectly with these topics and terms. Translate these curriculum concepts accurately into the requested output language (${langName}).\n`;
+        }
+
+        const pedagogicalFramework = `\n\nPEDAGOGICAL FRAMEWORK & ACTIVE LEARNING METHODS GUIDE:\n- "play" (Learning through play / التعلم باللعب / یاریکرن): Design a brief educational game or competition where students active-learn concepts.\n- "socratic" (Socratic Method / الحوار السقراطي / سوقراتى): Guide students through questioning and answers rather than lecturing, sparking analytical thinking.\n- "thinking" (Concept/Mental Map / الخريطة الذهنية / نه‌خشێ هزری): Students visualize concepts graphically on whiteboard or papers, drawing connections between subtopics.\n- "singapore" (Singapore Math / الطريقة السنغافورية / سینگاپوری): Focus on Concrete-Pictorial-Abstract transition. Use visual blocks/bar models before abstract numbers.\n- "verbal" (Semantic/Terminology Map / خريطة المفاهيم / نه‌خشێ زاراڤا): Focus on vocabulary building, root meanings, and structural definitions of terms.\n- "kwl" (KWL Chart / جدول التعلم / KWL): Structure warm-up around "What I Know", "What I Want to know", and end-of-lesson "What I Learnt".\n- "hexagon" (Hexagonal Learning / التعلم السداسي / شەش گوشەیی): Hexagon cards representing ideas are linked together, showing multidirectional cause-effect relationships.\n- "hafftaman" (7-E Learning Model / التعلم السباعي / هەڤتە مەن): Cycle through Excite, Explore, Explain, Elaborate, Evaluate, Extend, Exchange.\n- "puzzle" (Jigsaw Puzzle method / أحجية الصور مقطعة / پەزڵ): Cooperative learning where each student masters one piece of information and teaches it to their peers.\n- "evidence" (Inquiry-Based Learning / الاستقصاء العلمي / بەلگەیی): Focus on research, evidence gathering, data analysis, and validating scientific/historical statements.\n\nCLASSROOM TOOLS GUIDELINES:\n- "body_language" (Gesture and movement / لغة الجسد): The teacher uses active roleplay, gestures, or physical enactments to illustrate concepts.\n- "colored_paper" (Work cards / أوراق ملونة): Collaborative group worksheets, flashcards, or sorting tokens.\n- "datashow" / "video" (Digital projector / عرض البيانات): Injected media to illustrate highly visual, microscopic, or historical events.\n- "special_questions" (Differentiated questions / أسئلة تمايزية): Target weak, average, and talented students specifically.\n- "group" (Teamwork / مجموعات): Ensure activities mention role assignments (scribe, presenter, timekeeper).\nEnsure that whenever you select a method or tool in the JSON response, the "activity" and "intro" descriptions must explicitly detail how that method and tool are practically implemented.\n`;
+
+        let kurdishSpecificInstructions = '';
+        if (currentLang === 'ku') {
+            kurdishSpecificInstructions = `\nDIALECT RULES FOR KURDISH BADINI (ku):\n- Use Badini dialect words: "پەرتووك" (not کتێب), "قوتابی" (not خوێندکار), "بەرسڤ" (not وەڵام), "پسیار" (not پرسیار), "دەفتەر" (not دەفتەرەکە), "ڤەکری" (not کراوە), "چەوا" (not چۆن), "ل سەر" (not لەسەر), "ل" (not لە), "نڤیسین" (not نووسین), "بووری" (not ڕابردوو), "کارکرن" (not کارکردن).\n- Verbs should use Badini prefixes and suffixes: e.g. "دروست بکەت" (not دروست بکات), "فێر ببیت" (not فێر بێت).\n- Ensure spelling uses correct Kurdish Unicode characters (e.g., standard "ڕ" and "ڵ" where appropriate, correct "ە" and "ێ").\n`;
+        } else if (currentLang === 'ckb') {
+            kurdishSpecificInstructions = `\nDIALECT RULES FOR KURDISH SORANI (ckb):\n- Use Sorani dialect words: "کتێب" or "پەڕتووک", "قوتابی" or "خوێندکار", "وەڵام" (not بەرسڤ), "پرسیار" (not پسیار), "کراوە" (not ڤەکری), "چۆن" (not چەوا), "لەسەر" (not ل سەر), "لە" (not ل), "نووسین" (not نڤیسین), "ڕابردوو" (not بووری).\n- Verbs should use Sorani prefixes and suffixes: e.g. "دروست بکات" (not دروست بکەت), "فێر ببێت" (not فێر ببیت).\n- Ensure spelling uses correct Kurdish Unicode characters (e.g., standard "ڕ" and "ڵ" where appropriate, correct "ە" and "ێ").\n`;
+        }
+
+        const prompt = `You are a professional lesson planning assistant for schools. Write a completely unique, highly creative, and detailed daily lesson plan for the topic: "${topic}", subject: "${subjectName}", and grade: "${grade}".${curriculumContext}${pedagogicalFramework}
+IMPORTANT: Do NOT use generic or templated phrases. The objective, warm-up (intro), review, activity, and homework MUST be specifically custom-tailored to the technical nuances of the topic (${topic}) for this particular subject (${subjectName}) and grade level (${grade}), rather than general outlines. Make it extremely realistic and practical for a school teacher, ensuring high variety and zero repetitive sentences.
+The response MUST be a single raw JSON object matching this schema EXACTLY:
+{
+  "objective": "Detailed, clear, educational objective for the lesson",
+  "intro": "Engaging warm-up activity (2-5 minutes)",
+  "review": "Quick review of previous concepts (3-5 minutes)",
+  "activity": "Main classroom learning activity (25-30 minutes), group work, explanation, and practice",
+  "homework": "Specific homework assignment matching the topic (2-3 minutes)",
+  "methods": ["play", "socratic", "thinking", "singapore", "verbal", "kwl", "hexagon", "hafftaman", "puzzle", "evidence"],
+  "tools": ["book", "poster", "pen", "body_language", "colored_paper", "science", "map", "student", "whiteboard", "audio", "field_visit", "video", "datashow", "special_questions", "internet", "group"]
+}
+Notes for methods:
+- "thinking" stands for Concept/Mental Map (نەخشێ هزری)
+- "verbal" stands for Semantic/Terminology Map (نەخشێ زاراڤا)
+Select only the methods and tools from the provided list that are relevant and appropriate for this lesson.
+Output language requirement: The fields "objective", "intro", "review", "activity", and "homework" MUST be written completely in the ${langName} language. Do not mix other languages. Use standard educational terminology in the requested language.${kurdishSpecificInstructions}
+
+Example of expected detailed quality (shown in English for schema illustration, but you must output in ${langName}):
+{
+  "objective": "Students will construct and solve addition equations using multi-digit numbers, applying place value charts to resolve real-world pricing scenarios.",
+  "intro": "Show two shopping cards with items costing 120 and 345 dinars. Ask students: 'If you want to buy both, how do you add them up quickly? Let's write down your estimates on the board.' (3 minutes)",
+  "review": "Conduct a quick verbal game where students call out place values of numbers like 4,050 to ensure they remember units, tens, and hundreds. (4 minutes)",
+  "activity": "Walk the students through place value addition steps on the whiteboard using colored markers for carry-overs. Then, divide the class into cooperative groups of 4 and distribute store catalogues. Each group chooses three items, writes addition sums on worksheets, and helps weaker group members. The teacher monitors and offers live feedback. (25 minutes)",
+  "homework": "Select and write down the costs of three appliances in your home, construct addition equations, and solve them in your notebook to share with classmates tomorrow. (3 minutes)",
+  "methods": ["play", "thinking"],
+  "tools": ["book", "whiteboard", "colored_paper"]
+}`;
+        return prompt;
+    };
+
+    const runGeminiAIGenerator = (topic, subjectKey, grade, apiKey) => {
+        const generateBtn = document.getElementById('generateAiPlanBtn');
+        const loadingContainer = document.getElementById('aiLoadingContainer');
+        const progressBar = document.getElementById('aiProgressBar');
+        const statusText = document.getElementById('aiStatusText');
+
+        if (generateBtn) generateBtn.disabled = true;
+        if (loadingContainer) loadingContainer.style.display = 'block';
+        if (progressBar) progressBar.style.width = '10%';
+
+        const currentLang = window.currentLang || 'ku';
+
         const statusMsgs = {
             ku: {
                 step1: 'پەیوەندی ب داتابەیسا Gemini دهێتەکرن... 🌐',
@@ -2114,23 +2266,7 @@
         if (statusText) statusText.textContent = msg.step1;
         if (progressBar) progressBar.style.width = '30%';
 
-        const prompt = `You are a professional lesson planning assistant for schools. Write a completely unique, highly creative, and detailed daily lesson plan for the topic: "${topic}", subject: "${subjectName}", and grade: "${grade}".
-IMPORTANT: Do NOT use generic or templated phrases. The objective, warm-up (intro), review, activity, and homework MUST be specifically custom-tailored to the technical nuances of the topic (${topic}) for this particular subject (${subjectName}) and grade level (${grade}), rather than general outlines. Make it extremely realistic and practical for a school teacher, ensuring high variety and zero repetitive sentences.
-The response MUST be a single raw JSON object matching this schema EXACTLY:
-{
-  "objective": "Detailed, clear, educational objective for the lesson",
-  "intro": "Engaging warm-up activity (2-5 minutes)",
-  "review": "Quick review of previous concepts (3-5 minutes)",
-  "activity": "Main classroom learning activity (25-30 minutes), group work, explanation, and practice",
-  "homework": "Specific homework assignment matching the topic (2-3 minutes)",
-  "methods": ["play", "socratic", "thinking", "singapore", "verbal", "kwl", "hexagon", "hafftaman", "puzzle", "evidence"],
-  "tools": ["book", "poster", "pen", "body_language", "colored_paper", "science", "map", "student", "whiteboard", "audio", "field_visit", "video", "datashow", "special_questions", "internet", "group"]
-}
-Notes for methods:
-- "thinking" stands for Concept/Mental Map (نەخشێ هزری)
-- "verbal" stands for Semantic/Terminology Map (نەخشێ زاراڤا)
-Select only the methods and tools from the provided list that are relevant and appropriate for this lesson.
-Output language requirement: The fields "objective", "intro", "review", "activity", and "homework" MUST be written completely in the ${langName} language. Do not mix other languages. Use standard educational terminology in the requested language.`;
+        const prompt = compileAIPrompt(topic, subjectKey, grade, currentLang);
 
         setTimeout(() => {
             if (statusText) statusText.textContent = msg.step2;
@@ -2147,7 +2283,9 @@ Output language requirement: The fields "objective", "intro", "review", "activit
                     parts: [{ text: prompt }]
                 }],
                 generationConfig: {
-                    responseMimeType: 'application/json'
+                    responseMimeType: 'application/json',
+                    temperature: 0.7,
+                    maxOutputTokens: 2048
                 }
             })
         })
