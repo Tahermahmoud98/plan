@@ -88,10 +88,12 @@
                         <button id="archiveBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V6h5.17l2 2H20v10z"></path></svg><span data-i18n="archive">ئەرشیف</span></button>
                         <button id="saveLocalBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M17 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7l-4-4zm2 16H5V5h11.17L19 7.83V19zM12 18c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zM15 9H5V5h10v4z"></path></svg><span data-i18n="save_local">خەزنکرن</span></button>
                         <button id="saveImgBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"></path></svg><span data-i18n="image_png">وێنە (PNG)</span></button>
+                        <button id="printPlanBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"></path></svg><span data-i18n="print">چاپکرن</span></button>
                         <button id="saveFileBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zM5 20V4h9v5h5v11H5zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"></path></svg><span data-i18n="save_json">فایل (JSON)</span></button>
                         <button id="loadFileBtn" class="action-btn"><svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"></path></svg><span data-i18n="load_json">بارکرن ژ فایلێ</span></button>
                     </div>
                 </div>
+                 <button id="openAiAssistantBtn" class="action-btn ai-btn-glowing" title="مساعد التخطيط بالذكاء الاصطناعي" aria-label="مساعد التخطيط بالذكاء الاصطناعي"><i class="fas fa-magic"></i> <span data-i18n="ai_assistant_btn">مساعد الذكاء الاصطناعي 🪄✨</span></button>
                  <button id="toggleSectionsBtn" class="action-btn" title="کرنەڤە/گرن" aria-label="کرنەڤە یان گرتنا هەمی پشکان"><svg viewBox="0 0 24 24"><path d="M3,13H15V11H3M3,6V8H21V6M3,18H9V16H3V18Z"></path></svg><span data-i18n="expand_all">کرنەڤا هەمییان</span></button>
                 <input type="file" id="file-input" accept=".json">
                 <span id="autosave-status"></span>
@@ -141,6 +143,103 @@
         <div id="archiveModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="archiveModalTitle"><div class="modal-content"><div class="modal-header"><h2 id="archiveModalTitle">ئەرشیف</h2><button type="button" class="modal-close-btn" aria-label="گرتنا پەنجەرێ">&times;</button></div><div class="modal-body"><ul id="archiveList"></ul></div></div></div>
         <div id="confirmModal" class="modal-overlay" role="alertdialog" aria-modal="true" aria-labelledby="confirmModalTitle"><div class="modal-content" style="max-width: 450px;"><div class="modal-header"><h2 id="confirmModalTitle">پشتراستکرن</h2><button type="button" class="modal-close-btn" aria-label="گرتنا پەنجەرێ">&times;</button></div><div class="modal-body"><p id="confirmModalText"></p></div><div class="modal-footer"><button type="button" id="confirmModalCancel" class="action-btn">نەخێر</button><button type="button" id="confirmModalOk" class="action-btn btn-main-menu" style="background-color: var(--danger-color); border-color: var(--danger-color);">بەلێ</button></div></div></div>
         <div id="promptModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="promptModalTitle"><div class="modal-content" style="max-width: 450px;"><div class="modal-header"><h2 id="promptModalTitle"></h2><button type="button" class="modal-close-btn" aria-label="گرتنا پەنجەرێ">&times;</button></div><div class="modal-body"><div class="form-group"><label for="promptModalInput" class="sr-only">ناڤێ پلانێ</label><input type="text" id="promptModalInput"></div></div><div class="modal-footer"><button type="button" id="promptModalCancel" class="action-btn">نەخێر</button><button type="button" id="promptModalOk" class="action-btn btn-main-menu">پشتراستکرن</button></div></div></div>
+
+        <!-- AI Assistant Modal -->
+        <div id="aiModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="aiModalTitle">
+            <div class="modal-content ai-modal-content">
+                <div class="modal-header ai-modal-header">
+                    <h2 id="aiModalTitle"><i class="fas fa-magic"></i> <span data-i18n="ai_modal_title">هاریکارێ زیرەک یێ پلانێ (بێ ئینتەرنێت)</span></h2>
+                    <button type="button" class="modal-close-btn" aria-label="گرتنا پەنجەرێ">&times;</button>
+                </div>
+                <div class="modal-body ai-modal-body" style="padding: 20px 24px 28px; text-align: right;">
+                    <p class="ai-helper-desc" style="font-size: 0.85rem; color: var(--muted-text-color); margin-bottom: 16px;" data-i18n="ai_modal_desc">بابەتێ وانەیێ بنڤیسە، و بلا مۆلیدا زیرەکا ناڤخۆیی تەڤایا پلانێ بۆ تە ئامادە بکەت ب شێوەیەکێ دەستبەجێ و بێ ئینتەرنێت!</p>
+                    
+                    <div class="form-group">
+                        <label for="aiTopicInput" style="font-weight: 700; margin-bottom: 6px; display: block;" data-i18n="lbl_ai_topic">بابەتێ وانەیێ (العنوان یان الموضوع):</label>
+                        <input type="text" id="aiTopicInput" placeholder="بۆ نموونە: کۆکرنا ژماران، خولا ئاڤێ، Greeting, ..." style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); font-family: inherit;">
+                    </div>
+                    
+                    <div class="ai-grid-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px;">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="aiSubjectSelect" style="font-weight: 700; margin-bottom: 6px; display: block;" data-i18n="lbl_ai_subject">بابەت (المادة):</label>
+                            <select id="aiSubjectSelect" style="width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); font-family: inherit;">
+                                <option value="math" data-i18n="opt_math">بیرکاری (الرياضيات)</option>
+                                <option value="science" data-i18n="opt_science">زانست (العلوم)</option>
+                                <option value="english" data-i18n="opt_english">ئینگلیزی (English)</option>
+                                <option value="kurdish" data-i18n="opt_kurdish">کوردی (اللغة الكردية)</option>
+                                <option value="arabic" data-i18n="opt_arabic">عەرەبی (اللغة العربية)</option>
+                                <option value="religion" data-i18n="opt_religion">ئایین (الدين)</option>
+                                <option value="social" data-i18n="opt_social">کۆمەڵایەتی (الاجتماعيات)</option>
+                                <option value="art" data-i18n="opt_art">هونەر (التربية الفنية)</option>
+                                <option value="pe" data-i18n="opt_pe">وەرزش (التربية الرياضية)</option>
+                                <option value="skills" data-i18n="opt_skills">کارامەیی (المهارات الحياتية)</option>
+                                <option value="computer" data-i18n="opt_computer">کۆمپیوتەر (الحاسوب)</option>
+                                <option value="biology" data-i18n="opt_biology">زیندەوەر (الأحياء)</option>
+                                <option value="chemistry" data-i18n="opt_chemistry">کیمیا (الكيمياء)</option>
+                                <option value="physics" data-i18n="opt_physics">فیزیا (الفيزياء)</option>
+                                <option value="geography" data-i18n="opt_geography">جوگرافیا (الجغرافيا)</option>
+                                <option value="history" data-i18n="opt_history">مێژوو (التاريخ)</option>
+                                <option value="economics" data-i18n="opt_economics">ئابووری (الاقتصاد)</option>
+                                <option value="rights" data-i18n="opt_rights">ماف (حقوق الإنسان)</option>
+                                <option value="genocide" data-i18n="opt_genocide">جینۆساید (دراسات الإبادة)</option>
+                                <option value="philosophy" data-i18n="opt_philosophy">فەلسەفە (الفلسفة)</option>
+                                <option value="general" data-i18n="opt_general">گشتی (عام)</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="aiGradeSelect" style="font-weight: 700; margin-bottom: 6px; display: block;" data-i18n="lbl_ai_grade">پۆل (الصف):</label>
+                            <select id="aiGradeSelect" style="width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); font-family: inherit;">
+                                <option value="1" data-i18n="opt_grade_1">پۆلا ١ (الاول)</option>
+                                <option value="2" data-i18n="opt_grade_2">پۆلا ٢ (الثاني)</option>
+                                <option value="3" data-i18n="opt_grade_3">پۆلا ٣ (الثالث)</option>
+                                <option value="4" data-i18n="opt_grade_4">پۆلا ٤ (الرابع)</option>
+                                <option value="5" data-i18n="opt_grade_5">پۆلا ٥ (الخامس)</option>
+                                <option value="6" data-i18n="opt_grade_6">پۆلا ٦ (السادس)</option>
+                                <option value="7" data-i18n="opt_grade_7">پۆلا ٧ (السابع)</option>
+                                <option value="8" data-i18n="opt_grade_8">پۆلا ٨ (الثامن)</option>
+                                <option value="9" data-i18n="opt_grade_9">پۆلا ٩ (التاسع)</option>
+                                <option value="10" data-i18n="opt_grade_10">پۆلا ١٠ (العاشر)</option>
+                                <option value="11" data-i18n="opt_grade_11">پۆلا ١١ (الحادي عشر)</option>
+                                <option value="12" data-i18n="opt_grade_12">پۆلا ١٢ (الثاني عشر)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Gemini AI Config Accordion -->
+                    <details class="ai-api-details" style="margin-top: 14px; margin-bottom: 16px; border: 1px solid var(--border-color); border-radius: 8px; padding: 10px; background: rgba(var(--primary-color-rgb), 0.02); direction: inherit;">
+                        <summary style="font-weight: 700; cursor: pointer; color: var(--primary-color); font-size: 0.85rem; display: flex; align-items: center; gap: 6px; justify-content: space-between; user-select: none;">
+                            <span data-i18n="lbl_gemini_settings">🔑 ڕێکخستنێن ژیرییا Gemini</span>
+                            <i class="fas fa-chevron-down" style="font-size: 0.75rem;"></i>
+                        </summary>
+                        <div class="details-content" style="margin-top: 10px; display: flex; flex-direction: column; gap: 10px;">
+                            <label class="checkbox-item" style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 0.85rem; margin-bottom: 4px; direction: inherit;">
+                                <input type="checkbox" id="aiUseGeminiApi" style="cursor: pointer;">
+                                <span data-i18n="chk_use_gemini">چالاککرنا دۆخێ سەر هێڵ (ژیرییا ڕاستەقینە)</span>
+                            </label>
+                            <div class="form-group" style="margin-bottom: 0; display: flex; flex-direction: column; gap: 4px; direction: inherit;">
+                                <label for="aiGeminiApiKey" style="font-weight: 700; font-size: 0.8rem;" data-i18n="lbl_gemini_key">کلیلێ API یێ Gemini (ئارەزوومەندانە):</label>
+                                <input type="password" id="aiGeminiApiKey" placeholder="AIzaSy..." style="width: 100%; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); font-size: 0.85rem; font-family: monospace;">
+                            </div>
+                            <div style="font-size: 0.75rem; text-align: start;">
+                                <a href="https://aistudio.google.com/" target="_blank" style="color: var(--primary-color); text-decoration: underline;" data-i18n="link_get_key">Get a free API key from Google AI Studio</a>
+                            </div>
+                        </div>
+                    </details>
+                    
+                    <button type="button" id="generateAiPlanBtn" class="ai-generate-btn">
+                        <i class="fas fa-sparkles"></i> <span data-i18n="btn_generate_ai">تولید ب رێکا ژیرییا دەستکرد 🪄✨</span>
+                    </button>
+                    
+                    <!-- AI Loading Progress Simulation -->
+                    <div id="aiLoadingContainer" class="ai-loading-container" style="display: none; margin-top: 20px; background: rgba(var(--primary-color-rgb), 0.04); border-radius: 12px; padding: 16px; border: 1px solid rgba(var(--primary-color-rgb), 0.1);">
+                        <div class="ai-loader-bar">
+                            <div id="aiProgressBar" class="ai-progress-bar"></div>
+                        </div>
+                        <div id="aiStatusText" class="ai-status-text" style="font-size:0.82rem; font-weight:700; color:var(--primary-color); text-align:center;" data-i18n="ai_status_analyzing">ژیرییا دەستکرد بابەت و پۆلێ شلوڤە دکەت...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <div id="themeModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="themeModalTitle">
             <div class="modal-content theme-modal-content">
                 <div class="theme-modal-header">
@@ -156,63 +255,9 @@
                 </div>
                 <div class="theme-info-banner">
                     <i class="fas fa-leaf" style="color: var(--primary-color);"></i>
-                    <span>هەمی ئەڤ ثیمە هاتیە دروستکرن ب ڕەنگێن هادئ بۆ ئارامکرنا چاڤی و خەزنگرنا مەرەکەبا چاپکەرى.</span>
+                    <span>هەمي ئەڤ ثيمە هاتیە دروستکرن ب ڕەنگێن هادئ بۆ ئارامکرنا چاڤی و خەزنگرنا مەرەکەبا چاپکەرى.</span>
                 </div>
                 <div class="theme-modal-body" id="themeModalBody"></div>
-            </div>
-        </div>
-
-        <!-- What's New Update Modal -->
-        <div id="updateModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="updateModalTitle">
-            <div class="modal-content update-modal-content">
-                <div class="modal-header">
-                    <h2 id="updateModalTitle"><i class="fas fa-magic" style="color: var(--primary-color);"></i> <span data-i18n="update_title">نووترین نوژەنکرنڤە (v2.4)</span> <span class="version-badge">v2.4</span></h2>
-                    <button type="button" class="modal-close-btn" aria-label="گرتنا پەنجەرێ">&times;</button>
-                </div>
-                <div class="modal-body update-modal-body">
-                    <p class="update-welcome" data-i18n="update_welcome">بخێر بێی بۆ وەشانا نوی يا بەرنامێ پلانا روژانە! ئەڤە گرنکترین گوهورین و تایبتمەندیێن نوی نـە:</p>
-                    
-                    <ul class="update-features-list">
-                        <li>
-                            <i class="fas fa-globe feature-icon"></i>
-                            <div>
-                                <strong data-i18n="up_feat_lang_title">زێدەکرنا زمانان (العربية، English، کوردی):</strong>
-                                <p data-i18n="up_feat_lang_desc">بۆشیا گوڕینا زمانى ب ئاسانی بۆ عەرەبی، ئینگلیزی، سۆرانی و بادینی.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fas fa-palette feature-icon"></i>
-                            <div>
-                                <strong data-i18n="up_feat_theme_title">50+ ثيمێن هادئ (ثيمات جديدة):</strong>
-                                <p data-i18n="up_feat_theme_desc">زێدەکرنا 50 ثيمێن هادئ و جوان بۆ ئارامکرنا چاڤی و پاراستنا حبرا چاپکەرى.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fas fa-mobile-alt feature-icon"></i>
-                            <div>
-                                <strong data-i18n="up_feat_pwa_title">تطبيق مثبت وکارکرن بێ ئینترنێت (PWA):</strong>
-                                <p data-i18n="up_feat_pwa_desc">بۆشیا تثبیتکرنا بەرنامەی ل سەر شاشا موبایلێ یان کومپیوترێ و کارکرن بێ هێلا ئینترنێتێ.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fas fa-camera feature-icon"></i>
-                            <div>
-                                <strong data-i18n="up_feat_hd_title">التقاط الصور HD وپاراستنا پەیڤان:</strong>
-                                <p data-i18n="up_feat_hd_desc">چێکرنا وێنەیێن PNG ناصع ب کوالێتیا بلندا HD بێ تێکچوونا ناڤ و پیتا.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fas fa-feather-alt feature-icon"></i>
-                            <div>
-                                <strong data-i18n="up_feat_logo_title">شعارێ نوی یێ دەفتەر و قلمى:</strong>
-                                <p data-i18n="up_feat_logo_desc">تصمیما نوی يا شعارێ بەرنامەی ب شێوازێ دەفتەر و قلمێ زێڕینی.</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-                <div class="modal-footer" style="text-align: center; margin-top: 15px;">
-                    <button type="button" id="updateModalOk" class="action-btn btn-main-menu" style="padding: 10px 30px; font-size: 1rem; border-radius: 25px;" data-i18n="update_ok">باشە، تێگەهشتم 👍</button>
-                </div>
             </div>
         </div>
         <!-- Distinct Premium User Account Modal -->

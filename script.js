@@ -40,7 +40,10 @@
             archive: 'lessonPlanArchive_v6',
             autosave: 'lessonPlanAutosave_v6',
             theme: 'lessonPlanTheme_v6',
-            collapsedSections: 'lessonPlanCollapsedSections_v6'
+            collapsedSections: 'lessonPlanCollapsedSections_v6',
+            pinnedValues: 'lessonPlanPinned_v6',
+            geminiApiKey: 'lessonPlanGeminiApiKey_v6',
+            geminiApiUse: 'lessonPlanGeminiApiUse_v6'
         },
         autosaveDelay: 1500,
     };
@@ -58,6 +61,47 @@
             theme_btn: "ثيم (50)",
             install_btn: "تثبيت التطبيق",
             actions_btn: "کردارەکان",
+            ai_assistant_btn: "ژیر 🪄",
+            ai_modal_title: "هاریکارێ ژیرییا دەستکرد",
+            ai_modal_desc: "بابەتێ وانەیێ بنڤیسە، و بلا مۆلیدا زیرەکا ناڤخۆیی تەڤایا پلانێ بۆ تە ئامادە بکەت!",
+            lbl_ai_topic: "بابەتێ وانەیێ:",
+            lbl_ai_subject: "بابەت:",
+            lbl_ai_grade: "پۆل:",
+            btn_generate_ai: "تولید ب رێکا ژیرییا دەستکرد 🪄",
+            class_label: "پۆلا",
+            opt_math: "بیرکاری (الرياضيات)",
+            opt_science: "زانست (العلوم)",
+            opt_english: "ئینگلیزی (English)",
+            opt_kurdish: "کوردی (اللغة الكردية)",
+            opt_arabic: "عەرەبی (اللغة العربية)",
+            opt_general: "گشتی (عام)",
+            opt_religion: "ئایین (الدين)",
+            opt_social: "کۆمەڵایەتی (الاجتماعيات)",
+            opt_art: "هونەر (التربية الفنية)",
+            opt_pe: "وەرزش (التربية الرياضية)",
+            opt_skills: "کارامەیی (المهارات الحياتية)",
+            opt_computer: "کۆمپیوتەر (الحاسوب)",
+            opt_biology: "زیندەوەر (الأحياء)",
+            opt_chemistry: "کیمیا (الكيمياء)",
+            opt_physics: "فیزیا (الفيزياء)",
+            opt_geography: "جوگرافیا (الجغرافيا)",
+            opt_history: "مێژوو (التاريخ)",
+            opt_economics: "ئابووری (الاقتصاد)",
+            opt_rights: "ماف (حقوق الإنسان)",
+            opt_genocide: "جینۆساید (دراسات الإبادة)",
+            opt_philosophy: "فەلسەفە (الفلسفة)",
+            opt_grade_1: "پۆلا ١ (الاول)",
+            opt_grade_2: "پۆلا ٢ (الثاني)",
+            opt_grade_3: "پۆلا ٣ (الثالث)",
+            opt_grade_4: "پۆلا ٤ (الرابع)",
+            opt_grade_5: "پۆلا ٥ (الخامس)",
+            opt_grade_6: "پۆلا ٦ (السادس)",
+            opt_grade_7: "پۆلا ٧ (السابع)",
+            opt_grade_8: "پۆلا ٨ (الثامن)",
+            opt_grade_9: "پۆلا ٩ (التاسع)",
+            opt_grade_10: "پۆلا ١٠ (العاشر)",
+            opt_grade_11: "پۆلا ١١ (الحادي عشر)",
+            opt_grade_12: "پۆلا ١٢ (الثاني عشر)",
             new_plan: "پلانا نوى",
             archive: "ئەرشیف",
             save_local: "خەزنکرن",
@@ -81,9 +125,9 @@
             sec_methods: "رێکێن وانەگوتنێ",
             m_play: "یاریکرن",
             m_socratic: "سوقراتى",
-            m_thinking: "خارێتا ژەهنی",
+            m_thinking: "نه‌خشێ هزری",
             m_singapore: "سینگاپوری",
-            m_verbal: "خارێتا دلالی",
+            m_verbal: "نه‌خشێ زاراڤا",
             m_kwl: "KWL",
             m_hexagon: "شەش گوشەیی",
             m_hafftaman: "هەڤتە مەن",
@@ -149,7 +193,12 @@
             lbl_reg_phone: "ژمارا تەلەفۆنێ:",
             lbl_reg_password: "کليلا نهێنی:",
             lbl_reg_confirm_password: "پشتراستکرنا کلیلێ:",
-            btn_reg_submit: "چێکرنا هەژمارا نوی ✨"
+            btn_reg_submit: "چێکرنا هەژمارا نوی ✨",
+            lbl_gemini_key: "کلیلێ API یێ Gemini (ئارەزوومەندانە):",
+            ph_gemini_key: "کلیلێ ل ڤێرە بچسبینە...",
+            link_get_key: "دەستکەفتنا کلیلەکا خۆڕایی ژ لایێ گوگل ڤە",
+            chk_use_gemini: "چالاککرنا دۆخێ سەر هێڵ (ژیرییا ڕاستەقینە)",
+            lbl_gemini_settings: "ڕێکخستنێن ژیرییا Gemini 🔑"
         },
         ckb: {
             name: "سۆرانی",
@@ -159,6 +208,47 @@
             theme_btn: "ڕووکار (50)",
             install_btn: "دابەزاندنی بەرنامە",
             actions_btn: "کردارەکان",
+            ai_assistant_btn: "ژیر 🪄",
+            ai_modal_title: "یارمەتیدەری ژیریی دەستکرد",
+            ai_modal_desc: "بابەتی وانەکە بنووسە، و با مۆلیدەی ژیریی دەستکرد هەموو پلانەکەت بۆ ئامادە بکات!",
+            lbl_ai_topic: "بابەتی وانەکە:",
+            lbl_ai_subject: "بابەت:",
+            lbl_ai_grade: "پۆل:",
+            btn_generate_ai: "تولید بە ڕێگای ژیریی دەستکرد 🪄",
+            class_label: "پۆلی",
+            opt_math: "بیرکاری (الرياضيات)",
+            opt_science: "زانست (العلوم)",
+            opt_english: "ئینگلیزی (English)",
+            opt_kurdish: "کوردی (اللغة الكردية)",
+            opt_arabic: "عەرەبی (اللغة العربية)",
+            opt_general: "گشتی (عام)",
+            opt_religion: "ئایین (الدين)",
+            opt_social: "کۆمەڵایەتی (الاجتماعيات)",
+            opt_art: "هونەر (التربية الفنية)",
+            opt_pe: "وەرزش (التربية الرياضية)",
+            opt_skills: "کارامەیی (المهارات الحياتية)",
+            opt_computer: "کۆمپیوتەر (الحاسوب)",
+            opt_biology: "زیندەوەر (الأحياء)",
+            opt_chemistry: "کیمیا (الكيمياء)",
+            opt_physics: "فیزیا (الفيزياء)",
+            opt_geography: "جوگرافیا (الجغرافيا)",
+            opt_history: "مێژوو (التاريخ)",
+            opt_economics: "ئابووری (الاقتصاد)",
+            opt_rights: "ماف (حقوق الإنسان)",
+            opt_genocide: "جینۆساید (دراسات الإبادة)",
+            opt_philosophy: "فەلسەفە (الفلسفة)",
+            opt_grade_1: "پۆلی ١ (الاول)",
+            opt_grade_2: "پۆلی ٢ (الثاني)",
+            opt_grade_3: "پۆلی ٣ (الثالث)",
+            opt_grade_4: "پۆلی ٤ (الرابع)",
+            opt_grade_5: "پۆلی ٥ (الخامس)",
+            opt_grade_6: "پۆلی ٦ (السادس)",
+            opt_grade_7: "پۆلی ٧ (السابع)",
+            opt_grade_8: "پۆلی ٨ (الثامن)",
+            opt_grade_9: "پۆلی ٩ (التاسع)",
+            opt_grade_10: "پۆلی ١٠ (العاشر)",
+            opt_grade_11: "پۆلی ١١ (الحادي عشر)",
+            opt_grade_12: "پۆلی ١٢ (الثاني عشر)",
             new_plan: "پلانی تازه",
             archive: "ئەرشیڤ",
             save_local: "پاشکەوتکردن",
@@ -182,9 +272,9 @@
             sec_methods: "ڕێگاکانی وانەوتنەوە",
             m_play: "یاری پێکردن",
             m_socratic: "سۆقڕاتی",
-            m_thinking: "خارێتا ژەهنی",
+            m_thinking: "نهخشێ هزری",
             m_singapore: "سینگاپووری",
-            m_verbal: "خارێتا دلالی",
+            m_verbal: "نهخشێ زاراڤا",
             m_kwl: "KWL",
             m_hexagon: "شەش گۆشەیی",
             m_hafftaman: "حەوت مەن",
@@ -250,7 +340,12 @@
             lbl_reg_phone: "ژمارەی تەلەفۆن:",
             lbl_reg_password: "وشەی نهێنی:",
             lbl_reg_confirm_password: "دووبارەکردنەوەی وشەی نهێنی:",
-            btn_reg_submit: "دروستکردنی هەژماری نوێ ✨"
+            btn_reg_submit: "دروستکردنی هەژماری نوێ ✨",
+            lbl_gemini_key: "کلیلەی API یی Gemini (ئارەزوومەندانە):",
+            ph_gemini_key: "کلیلەکە لێرە بچسپێنە...",
+            link_get_key: "دەستکەوتنی کلیلێکی خۆڕایی لە لایەن گووگڵەوە",
+            chk_use_gemini: "چالاککردنی دۆخی سەر هێڵ (ژیریی ڕاستەقینە)",
+            lbl_gemini_settings: "ڕێکخستنەکانی ژیریی Gemini 🔑"
         },
         ar: {
             name: "العربية",
@@ -260,6 +355,47 @@
             theme_btn: "الثيمات (50)",
             install_btn: "تثبيت التطبيق",
             actions_btn: "الإجراءات",
+            ai_assistant_btn: "الذكاء 🪄",
+            ai_modal_title: "مساعد الذكاء الاصطناعي",
+            ai_modal_desc: "اكتب موضوع الدرس، ودع مولد الذكاء الاصطناعي يجهز لك الخطة كاملة!",
+            lbl_ai_topic: "موضوع الدرس:",
+            lbl_ai_subject: "المادة:",
+            lbl_ai_grade: "الصف:",
+            btn_generate_ai: "توليد بالذكاء الاصطناعي 🪄",
+            class_label: "الصف",
+            opt_math: "الرياضيات",
+            opt_science: "العلوم",
+            opt_english: "اللغة الإنكليزية",
+            opt_kurdish: "اللغة الكردية",
+            opt_arabic: "اللغة العربية",
+            opt_general: "عام",
+            opt_religion: "التربية الإسلامية / الدين",
+            opt_social: "الاجتماعيات",
+            opt_art: "التربية الفنية",
+            opt_pe: "التربية الرياضية",
+            opt_skills: "المهارات الحياتية",
+            opt_computer: "الحاسوب / الكمبيوتر",
+            opt_biology: "علم الأحياء",
+            opt_chemistry: "الكيمياء",
+            opt_physics: "الفيزياء",
+            opt_geography: "الجغرافيا",
+            opt_history: "التاريخ",
+            opt_economics: "الاقتصاد",
+            opt_rights: "حقوق الإنسان",
+            opt_genocide: "دراسات الإبادة الجماعية",
+            opt_philosophy: "الفلسفة",
+            opt_grade_1: "الصف الأول",
+            opt_grade_2: "الصف الثاني",
+            opt_grade_3: "الصف الثالث",
+            opt_grade_4: "الصف الرابع",
+            opt_grade_5: "الصف الخامس",
+            opt_grade_6: "الصف السادس",
+            opt_grade_7: "الصف السابع",
+            opt_grade_8: "الصف الثامن",
+            opt_grade_9: "الصف التاسع",
+            opt_grade_10: "الصف العاشر",
+            opt_grade_11: "الصف الحادي عشر",
+            opt_grade_12: "الصف الثاني عشر",
             new_plan: "خطة جديدة",
             archive: "الأرشيف",
             save_local: "حفظ الخطة",
@@ -351,7 +487,12 @@
             lbl_reg_phone: "رقم الهاتف:",
             lbl_reg_password: "كلمة المرور:",
             lbl_reg_confirm_password: "تأكيد كلمة المرور:",
-            btn_reg_submit: "إنشاء حساب معلم جديد ✨"
+            btn_reg_submit: "إنشاء حساب معلم جديد ✨",
+            lbl_gemini_key: "مفتاح API لـ Gemini (اختياري):",
+            ph_gemini_key: "الصق مفتاح Gemini هنا...",
+            link_get_key: "الحصول على مفتاح مجاني من جوجل",
+            chk_use_gemini: "تفعيل الوضع المتصل (ذكاء حقيقي)",
+            lbl_gemini_settings: "إعدادات ذكاء Gemini 🔑"
         },
         en: {
             name: "English",
@@ -361,6 +502,47 @@
             theme_btn: "Themes (50)",
             install_btn: "Install App",
             actions_btn: "Actions",
+            ai_assistant_btn: "AI 🪄",
+            ai_modal_title: "AI Assistant",
+            ai_modal_desc: "Enter the lesson topic, and let the AI assistant generate the complete plan for you!",
+            lbl_ai_topic: "Lesson Topic:",
+            lbl_ai_subject: "Subject:",
+            lbl_ai_grade: "Grade:",
+            btn_generate_ai: "Generate with AI 🪄",
+            class_label: "Grade",
+            opt_math: "Mathematics",
+            opt_science: "Science",
+            opt_english: "English Language",
+            opt_kurdish: "Kurdish Language",
+            opt_arabic: "Arabic Language",
+            opt_general: "General / Other",
+            opt_religion: "Religion / Islamic Ed.",
+            opt_social: "Social Studies",
+            opt_art: "Art Education",
+            opt_pe: "Physical Education (PE)",
+            opt_skills: "Life Skills",
+            opt_computer: "Computer Science",
+            opt_biology: "Biology",
+            opt_chemistry: "Chemistry",
+            opt_physics: "Physics",
+            opt_geography: "Geography",
+            opt_history: "History",
+            opt_economics: "Economics",
+            opt_rights: "Human Rights",
+            opt_genocide: "Genocide Studies",
+            opt_philosophy: "Philosophy",
+            opt_grade_1: "Grade 1",
+            opt_grade_2: "Grade 2",
+            opt_grade_3: "Grade 3",
+            opt_grade_4: "Grade 4",
+            opt_grade_5: "Grade 5",
+            opt_grade_6: "Grade 6",
+            opt_grade_7: "Grade 7",
+            opt_grade_8: "Grade 8",
+            opt_grade_9: "Grade 9",
+            opt_grade_10: "Grade 10",
+            opt_grade_11: "Grade 11",
+            opt_grade_12: "Grade 12",
             new_plan: "New Plan",
             archive: "Archive",
             save_local: "Save Plan",
@@ -452,15 +634,22 @@
             lbl_reg_phone: "Phone Number:",
             lbl_reg_password: "Password:",
             lbl_reg_confirm_password: "Confirm Password:",
-            btn_reg_submit: "Create Teacher Account ✨"
+            btn_reg_submit: "Create Teacher Account ✨",
+            lbl_gemini_key: "Gemini API Key (Optional):",
+            ph_gemini_key: "Paste your Gemini API key here...",
+            link_get_key: "Get a free API key from Google AI Studio",
+            chk_use_gemini: "Enable Online Mode (Real AI)",
+            lbl_gemini_settings: "Gemini AI Settings 🔑"
         }
     };
 
     let currentLang = localStorage.getItem('app_language') || 'ku';
+    window.currentLang = currentLang;
 
     const setLanguage = (langKey) => {
         if (!i18n[langKey]) langKey = 'ku';
         currentLang = langKey;
+        window.currentLang = langKey;
         const dict = i18n[langKey];
 
         dom.html.setAttribute('dir', dict.dir || 'rtl');
@@ -498,7 +687,7 @@
     // Convert teacher name → deterministic Firebase-compatible email
     const nameToEmail = (name) => {
         const encoded = btoa(unescape(encodeURIComponent(name.trim().toLowerCase())))
-                            .replace(/[^a-zA-Z0-9]/g, '');
+            .replace(/[^a-zA-Z0-9]/g, '');
         return encoded + '@planapp.io';
     };
 
@@ -510,19 +699,19 @@
     // Update all UI elements that depend on auth state
     const updateUserUI = (user) => {
         const userBtnLabel = document.getElementById('currentUserName');
-        const logoutOpt    = document.getElementById('logoutUserOption');
-        const openRegBtn   = document.getElementById('openRegisterModalBtn');
+        const logoutOpt = document.getElementById('logoutUserOption');
+        const openRegBtn = document.getElementById('openRegisterModalBtn');
         const openLoginBtn = document.getElementById('openLoginModalBtn');
 
         if (user) {
             if (userBtnLabel) userBtnLabel.textContent = user.name;
-            if (openRegBtn)   openRegBtn.style.display   = 'none';
-            if (openLoginBtn) openLoginBtn.style.display  = 'none';
-            if (logoutOpt)    logoutOpt.style.display     = 'block';
+            if (openRegBtn) openRegBtn.style.display = 'none';
+            if (openLoginBtn) openLoginBtn.style.display = 'none';
+            if (logoutOpt) logoutOpt.style.display = 'block';
 
             // Auto-fill plan fields from profile
             const teacherInput = document.getElementById('teacher_name');
-            const schoolInput  = document.getElementById('schoolName');
+            const schoolInput = document.getElementById('schoolName');
             const subjectInput = document.getElementById('subject');
 
             if (teacherInput && (!teacherInput.value || teacherInput.value === 'م. طاهر محمود'))
@@ -533,10 +722,10 @@
                 subjectInput.value = user.subject;
         } else {
             const dict = i18n[currentLang] || i18n.ku;
-            if (userBtnLabel) userBtnLabel.textContent  = dict.user_guest || 'چێکرنا حسابى';
-            if (openRegBtn)   openRegBtn.style.display   = 'block';
-            if (openLoginBtn) openLoginBtn.style.display  = 'block';
-            if (logoutOpt)    logoutOpt.style.display     = 'none';
+            if (userBtnLabel) userBtnLabel.textContent = dict.user_guest || 'چێکرنا حسابى';
+            if (openRegBtn) openRegBtn.style.display = 'block';
+            if (openLoginBtn) openLoginBtn.style.display = 'block';
+            if (logoutOpt) logoutOpt.style.display = 'none';
         }
     };
 
@@ -741,6 +930,9 @@
         (plan.tableRows && plan.tableRows.length > 0 ? plan.tableRows : [{}]).forEach(createTableRow);
         document.getElementById('current_plan_id').value = plan.id || '';
 
+        // Sync pin highlights with the loaded plan
+        updatePinButtonsUI();
+
         setTimeout(() => {
             dom.allTextareas.forEach(ta => {
                 resizeTextarea(ta);
@@ -754,11 +946,21 @@
         document.getElementById('planTitle').value = 'پلانا روژانە یا خواندنێ';
         document.getElementById('schoolName').value = 'قوتابخانا ... يا بنەرەت';
         document.getElementById('current_plan_id').value = '';
+
         dom.tableBody.innerHTML = '';
-        const newRow = createTableRow();
-        newRow.querySelector('input[data-key="class"]').focus();
+        const pinned = getPinnedValues();
+        if (pinned.hasOwnProperty('plan_table') && Array.isArray(pinned.plan_table) && pinned.plan_table.length > 0) {
+            pinned.plan_table.forEach(rowData => createTableRow(rowData));
+        } else {
+            const newRow = createTableRow();
+            newRow.querySelector('input[data-key="class"]').focus();
+        }
+
         localStorage.removeItem(config.keys.autosave);
         dom.autosaveStatus.textContent = '';
+
+        // Apply pinned defaults to override form reset
+        applyPinnedValues();
 
         setTimeout(() => {
             dom.allTextareas.forEach(ta => {
@@ -766,6 +968,225 @@
                 updatePrintableContent(ta);
             });
         }, 50);
+    };
+
+    // --- Pinned Fields & Default Values System (📌) ---
+    const getPinnedValues = () => JSON.parse(localStorage.getItem(config.keys.pinnedValues) || '{}');
+
+    const setPinnedValue = (key, value) => {
+        const pinned = getPinnedValues();
+        pinned[key] = value;
+        localStorage.setItem(config.keys.pinnedValues, JSON.stringify(pinned));
+    };
+
+    const removePinnedValue = (key) => {
+        const pinned = getPinnedValues();
+        delete pinned[key];
+        localStorage.setItem(config.keys.pinnedValues, JSON.stringify(pinned));
+    };
+
+    const sectionFieldsMap = {
+        'section_main_info': ['teacher_name', 'subject', 'supervisor_name', 'class_supervisor'],
+        'section_schedule': ['plan_table'],
+        'section_objective': ['lesson_objective'],
+        'section_methods': ['teaching_methods'],
+        'section_tools': ['learning_tools'],
+        'section_activities': ['introduction', 'review', 'main_activity', 'homework'],
+        'section_notes': ['private_notes']
+    };
+
+    const updatePinButtonsUI = () => {
+        const pinned = getPinnedValues();
+
+        // 1. Update field-level pins
+        document.querySelectorAll('.pin-btn[data-target]').forEach(btn => {
+            const targetId = btn.dataset.target;
+            if (pinned.hasOwnProperty(targetId)) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+
+        // 2. Update section-level pins (active if ALL fields inside are pinned)
+        Object.keys(sectionFieldsMap).forEach(secId => {
+            const fields = sectionFieldsMap[secId];
+            const allPinned = fields.every(f => pinned.hasOwnProperty(f));
+            const secBtn = document.querySelector(`.pin-btn[data-section-target="${secId}"]`);
+            if (secBtn) {
+                if (allPinned) {
+                    secBtn.classList.add('active');
+                } else {
+                    secBtn.classList.remove('active');
+                }
+            }
+        });
+    };
+
+    const initPinSystem = () => {
+        const pinTargets = [
+            'teacher_name', 'subject', 'supervisor_name', 'class_supervisor',
+            'lesson_objective', 'introduction', 'review', 'main_activity', 'homework', 'private_notes'
+        ];
+
+        // 1. Add pin buttons to individual form group fields (and voice mics for textareas)
+        pinTargets.forEach(id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+
+            const formGroup = el.closest('.form-group');
+            if (formGroup) {
+                const label = formGroup.querySelector('label');
+                const pinBtn = document.createElement('button');
+                pinBtn.type = 'button';
+                pinBtn.className = 'pin-btn';
+                pinBtn.dataset.target = id;
+                pinBtn.title = 'تثبيت الحقل كافتراضي / جێگیرکرن';
+                pinBtn.innerHTML = '<i class="fas fa-thumbtack"></i>';
+
+                const actionsWrapper = document.createElement('div');
+                actionsWrapper.className = 'field-actions';
+                actionsWrapper.appendChild(pinBtn);
+
+                if (el.tagName === 'TEXTAREA' && (window.SpeechRecognition || window.webkitSpeechRecognition)) {
+                    const micBtn = document.createElement('button');
+                    micBtn.type = 'button';
+                    micBtn.className = 'mic-btn';
+                    micBtn.dataset.dictateTarget = id;
+                    micBtn.title = 'الإدخال الصوتي / نڤیسینا ب دەنگی';
+                    micBtn.innerHTML = '<i class="fas fa-microphone"></i>';
+                    actionsWrapper.appendChild(micBtn);
+                }
+
+                if (label && !label.classList.contains('sr-only')) {
+                    // Visible label - place wrapper inside the label
+                    label.style.display = 'flex';
+                    label.style.justifyContent = 'space-between';
+                    label.style.alignItems = 'center';
+                    label.style.width = '100%';
+                    label.appendChild(actionsWrapper);
+                } else {
+                    // No label or sr-only label - place wrapper in a header above field
+                    const headerDiv = document.createElement('div');
+                    headerDiv.className = 'field-pin-header';
+                    headerDiv.appendChild(actionsWrapper);
+                    el.parentNode.insertBefore(headerDiv, el);
+                }
+            }
+        });
+
+        // 2. Add pin button to schoolName and planTitle in header
+        ['schoolName', 'planTitle'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) {
+                const wrapper = document.createElement('div');
+                wrapper.className = 'header-input-wrapper';
+                el.parentNode.insertBefore(wrapper, el);
+                wrapper.appendChild(el);
+
+                const pinBtn = document.createElement('button');
+                pinBtn.type = 'button';
+                pinBtn.className = 'pin-btn header-pin';
+                pinBtn.dataset.target = id;
+                pinBtn.title = 'تثبيت كافتراضي / جێگیرکرن';
+                pinBtn.innerHTML = '<i class="fas fa-thumbtack"></i>';
+                wrapper.appendChild(pinBtn);
+            }
+        });
+
+        // 3. Add single section-level pin button to each section header
+        const sections = [
+            'section_main_info', 'section_schedule', 'section_objective',
+            'section_methods', 'section_tools', 'section_activities', 'section_notes'
+        ];
+        sections.forEach(secId => {
+            const sec = document.getElementById(secId);
+            if (sec) {
+                const header = sec.querySelector('.section-header h2');
+                if (header) {
+                    const pinBtn = document.createElement('button');
+                    pinBtn.type = 'button';
+                    pinBtn.className = 'pin-btn section-pin';
+                    pinBtn.dataset.sectionTarget = secId;
+                    pinBtn.title = 'تثبيت القسم بالكامل كافتراضي / جێگیرکرن';
+                    pinBtn.innerHTML = '<i class="fas fa-thumbtack"></i>';
+                    header.appendChild(pinBtn);
+                }
+            }
+        });
+
+        // 4. Click event handler for all pin buttons (both field and section pins)
+        document.addEventListener('click', (e) => {
+            const btn = e.target.closest('.pin-btn');
+            if (!btn) return;
+            e.preventDefault();
+            e.stopPropagation();
+
+            // A. Section-Level Pin Button
+            if (btn.dataset.sectionTarget) {
+                const secId = btn.dataset.sectionTarget;
+                const isPinned = btn.classList.contains('active');
+                const fields = sectionFieldsMap[secId] || [];
+
+                if (isPinned) {
+                    // Unpin all fields in this section
+                    fields.forEach(fieldId => removePinnedValue(fieldId));
+                    showToast('تم إلغاء التثبيت الافتراضي للقسم.', 'info');
+                } else {
+                    // Pin all fields in this section
+                    fields.forEach(fieldId => {
+                        let value;
+                        if (fieldId === 'plan_table') {
+                            value = Array.from(dom.tableBody.querySelectorAll('tr')).map(row => {
+                                const rowData = {};
+                                row.querySelectorAll('.table-input').forEach(input => rowData[input.dataset.key] = input.value);
+                                return rowData;
+                            });
+                        } else if (fieldId === 'teaching_methods' || fieldId === 'learning_tools') {
+                            const selector = fieldId === 'teaching_methods' ? '#teaching_methods input:checked' : '#learning_tools input:checked';
+                            value = Array.from(document.querySelectorAll(selector)).map(cb => cb.value);
+                        } else {
+                            const input = document.getElementById(fieldId);
+                            value = input ? input.value : '';
+                        }
+                        setPinnedValue(fieldId, value);
+                    });
+                    showToast('تم تثبيت القسم كافتراضي بنجاح!', 'success');
+                }
+                updatePinButtonsUI();
+            }
+            // B. Field-Level Pin Button
+            else if (btn.dataset.target) {
+                const targetId = btn.dataset.target;
+                const isPinned = btn.classList.contains('active');
+
+                if (isPinned) {
+                    removePinnedValue(targetId);
+                    showToast('تم إلغاء التثبيت الافتراضي.', 'info');
+                } else {
+                    let value;
+                    if (targetId === 'teaching_methods' || targetId === 'learning_tools') {
+                        const selector = targetId === 'teaching_methods' ? '#teaching_methods input:checked' : '#learning_tools input:checked';
+                        value = Array.from(document.querySelectorAll(selector)).map(cb => cb.value);
+                    } else if (targetId === 'plan_table') {
+                        value = Array.from(dom.tableBody.querySelectorAll('tr')).map(row => {
+                            const rowData = {};
+                            row.querySelectorAll('.table-input').forEach(input => rowData[input.dataset.key] = input.value);
+                            return rowData;
+                        });
+                    } else {
+                        const input = document.getElementById(targetId);
+                        value = input ? input.value : '';
+                    }
+
+                    setPinnedValue(targetId, value);
+                    showToast('تم تثبيت القيمة كافتراضية بنجاح!', 'success');
+                }
+                updatePinButtonsUI();
+            }
+        });
+
+        applyPinnedValues();
     };
 
     const getArchive = () => JSON.parse(localStorage.getItem(config.keys.archive) || '[]');
@@ -1140,6 +1561,9 @@
                 console.error("html2canvas error:", err);
             });
         });
+        document.getElementById('printPlanBtn').addEventListener('click', () => {
+            window.print();
+        });
 
         document.getElementById('saveFileBtn').addEventListener('click', () => {
             const data = getFormData();
@@ -1168,8 +1592,38 @@
 
         document.getElementById('addRowBtn').addEventListener('click', () => createTableRow());
 
-        document.getElementById("actionsMenuBtn").addEventListener("click", (e) => { e.stopPropagation(); dom.actionsDropdown.classList.toggle("show"); });
-        window.addEventListener('click', () => { if (dom.actionsDropdown.classList.contains('show')) dom.actionsDropdown.classList.remove('show'); });
+        // Global Dropdown Manager
+        document.addEventListener('click', (e) => {
+            const actionsMenuBtn = document.getElementById("actionsMenuBtn");
+            const userProfileBtn = document.getElementById("userProfileBtn");
+            const langSelectBtn = document.getElementById("langSelectBtn");
+
+            const actionsDropdown = document.getElementById("actionsDropdownContent");
+            const userDropdown = document.getElementById("userDropdownContent");
+            const langDropdown = document.getElementById("langDropdownContent");
+
+            const isClickActions = actionsMenuBtn && actionsMenuBtn.contains(e.target);
+            const isClickUser = userProfileBtn && userProfileBtn.contains(e.target);
+            const isClickLang = langSelectBtn && langSelectBtn.contains(e.target);
+
+            if (isClickActions) {
+                if (userDropdown) userDropdown.classList.remove('show');
+                if (langDropdown) langDropdown.classList.remove('show');
+                if (actionsDropdown) actionsDropdown.classList.toggle('show');
+            } else if (isClickUser) {
+                if (actionsDropdown) actionsDropdown.classList.remove('show');
+                if (langDropdown) langDropdown.classList.remove('show');
+                if (userDropdown) userDropdown.classList.toggle('show');
+            } else if (isClickLang) {
+                if (actionsDropdown) actionsDropdown.classList.remove('show');
+                if (userDropdown) userDropdown.classList.remove('show');
+                if (langDropdown) langDropdown.classList.toggle('show');
+            } else {
+                if (actionsDropdown && !actionsDropdown.contains(e.target)) actionsDropdown.classList.remove('show');
+                if (userDropdown && !userDropdown.contains(e.target)) userDropdown.classList.remove('show');
+                if (langDropdown && !langDropdown.contains(e.target)) langDropdown.classList.remove('show');
+            }
+        });
 
         document.getElementById('archiveBtn').addEventListener('click', () => { renderArchive(); openModal(dom.archiveModal); });
         const updateOkBtn = document.getElementById('updateModalOk');
@@ -1188,7 +1642,7 @@
             openModal(dom.themeModal);
         });
 
-        [dom.archiveModal, dom.confirmModal, dom.promptModal, dom.themeModal, document.getElementById('updateModal'), document.getElementById('authModal')].forEach(modal => {
+        [dom.archiveModal, dom.confirmModal, dom.promptModal, dom.themeModal, document.getElementById('updateModal'), document.getElementById('authModal'), document.getElementById('aiModal')].forEach(modal => {
             if (!modal) return;
             const closeBtn = modal.querySelector('.modal-close-btn');
             if (closeBtn) {
@@ -1229,15 +1683,6 @@
         const langBtn = document.getElementById('langSelectBtn');
         const langDropdown = document.getElementById('langDropdownContent');
         if (langBtn && langDropdown) {
-            langBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                if (dom.actionsDropdown) dom.actionsDropdown.classList.remove('show');
-                const userDropdown = document.getElementById('userDropdownContent');
-                if (userDropdown) userDropdown.classList.remove('show');
-
-                langDropdown.classList.toggle('show');
-            });
-
             document.querySelectorAll('.lang-opt').forEach(opt => {
                 opt.addEventListener('click', (e) => {
                     e.stopPropagation();
@@ -1249,12 +1694,6 @@
                     }
                 });
             });
-
-            window.addEventListener('click', () => {
-                if (langDropdown && langDropdown.classList.contains('show')) {
-                    langDropdown.classList.remove('show');
-                }
-            });
         }
         // User Account Dropdown and Modals Listeners
         const userBtn = document.getElementById('userProfileBtn');
@@ -1265,16 +1704,7 @@
         const openRegisterBtn = document.getElementById('openRegisterModalBtn');
         const openLoginBtn = document.getElementById('openLoginModalBtn');
 
-        // Click on user button: if not logged in, show dropdown; if logged in, show dropdown
-        if (userBtn && userDropdown) {
-            userBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                userDropdown.classList.toggle('show');
-            });
-            window.addEventListener('click', () => {
-                if (userDropdown && userDropdown.classList.contains('show')) userDropdown.classList.remove('show');
-            });
-        }
+        // User button dropdown toggle is managed globally
 
         // Open Register Modal button
         if (openRegisterBtn && authModal) {
@@ -1361,17 +1791,63 @@
                     showToast(`بخێر بێی م. ${cleanName}!`, 'success');
                     loginFormEl.reset();
                 } catch (err) {
+                    console.error('Login error details:', err);
                     // ❌ Register failed attempt
+                    let attemptsLeft = null;
                     if (typeof rlFailed === 'function') {
-                        const attemptsLeft = rlFailed(username);
-                        if (attemptsLeft <= 2 && attemptsLeft > 0) {
-                            showToast(`ناڤێ ماموستایی یان کلیل خەلاتە! (باقی ${attemptsLeft} محاولة)`, 'error');
-                        } else {
-                            showToast('ناڤێ ماموستایی یان کلیل خەلاتە!', 'error');
-                        }
-                    } else {
-                        showToast('ناڤێ ماموستایی یان کلیل خەلاتە!', 'error');
+                        attemptsLeft = rlFailed(username);
                     }
+
+                    const currentLang = window.currentLang || 'ku';
+
+                    const errMsgs = {
+                        'auth/user-not-found': {
+                            ku: 'ناڤێ ماموستایی نە یێ تۆمارکریە. تكايه پشتڕاست بە کو ناڤی ب دروستی بنڤیسی هەروەک چەوا تە جارا ئێکێ تۆمارکری (بۆ نموونە دگەل بۆشاییان یان پاشگرێن وەک م.).',
+                            ckb: 'ناوی مامۆستا تۆمار نەکراوە. تکایە دڵنیابە لە نووسینی ناوەکە بە تەواوی وەک یەکەم جار کە تۆمارت کردووە (بۆ نموونە لەگەڵ بۆشایییەکان یان پاشگرەکانی وەک م.).',
+                            ar: 'اسم المعلم غير مسجل. يرجى التأكد من كتابة الاسم تماماً كما سجلته أول مرة (بما في ذلك المسافات أو بادئة م.).',
+                            en: 'Teacher name not registered. Please ensure you write the name exactly as registered (e.g., spaces or "M." prefix).'
+                        },
+                        'auth/wrong-password': {
+                            ku: 'کليل خەلاتە! تكايه پشتڕاست بە و دووبارە هەوڵ بدە.',
+                            ckb: 'وشەی نهێنی هەڵەیە! تکایە دڵنیابە و دووبارە هەوڵ بدەرەوە.',
+                            ar: 'كلمة المرور غير صحيحة. يرجى التأكد وإعادة المحاولة.',
+                            en: 'Incorrect password. Please verify and try again.'
+                        },
+                        'auth/invalid-credential': {
+                            ku: 'ناڤێ ماموستایی یان کليل خەلاتە! تكايه پشتڕاست بە کو ناڤی ب دروستی بنڤیسی هەروەک چەوا تە جارا ئێکێ تۆمارکری.',
+                            ckb: 'ناوی مامۆستا یان وشەی نهێنی هەڵەیە! تکایە دڵنیابە لە نووسینی ناوەکە بە تەواوی وەک یەکەم جار کە تۆمارت کردووە.',
+                            ar: 'اسم المعلم أو كلمة المرور غير صحيحة. يرجى التأكد من كتابة الاسم تماماً كما سجلته أول مرة.',
+                            en: 'Incorrect name or password. Please make sure you write the name exactly as registered.'
+                        },
+                        'auth/network-request-failed': {
+                            ku: 'پەیوەندی ب شەبەکێ ڤە نەما! تكايه هێلا ئینترنێتێ پشکنین بکە.',
+                            ckb: 'پەیوەندی بە هێڵەوە نەما! تکایە هێڵی ئینتەرنێتەکەت بپشکنە.',
+                            ar: 'فشل الاتصال بالشبكة. يرجى التحقق من اتصال الإنترنت.',
+                            en: 'Network connection failed. Please check your internet connection.'
+                        },
+                        'default': {
+                            ku: 'ناڤێ ماموستایی یان کلیل خەلاتە!',
+                            ckb: 'ناوی مامۆستا یان وشەی نهێنی هەڵەیە!',
+                            ar: 'اسم المعلم أو كلمة المرور غير صحيحة!',
+                            en: 'Incorrect teacher name or password!'
+                        }
+                    };
+
+                    const code = err.code || 'default';
+                    const category = errMsgs[code] ? code : 'default';
+                    let errorMsg = errMsgs[category][currentLang] || errMsgs[category].ku;
+
+                    if (attemptsLeft !== null && attemptsLeft <= 2 && attemptsLeft > 0) {
+                        const attemptsMsg = {
+                            ku: ` (باقی ${attemptsLeft} هەوڵدان)`,
+                            ckb: ` (باقی ${attemptsLeft} هەوڵدان)`,
+                            ar: ` (باقي ${attemptsLeft} محاولات)`,
+                            en: ` (${attemptsLeft} attempts remaining)`
+                        };
+                        errorMsg += attemptsMsg[currentLang] || attemptsMsg.ku;
+                    }
+
+                    showToast(errorMsg, 'error');
                 } finally {
                     if (submitBtn) { submitBtn.disabled = false; submitBtn.style.opacity = '1'; }
                 }
@@ -1385,14 +1861,14 @@
                 e.preventDefault();
                 // Sanitize ALL inputs before processing
                 const san = typeof sanitize === 'function' ? sanitize : (s) => s.trim();
-                const name            = san(document.getElementById('reg_name').value);
-                const school          = san(document.getElementById('reg_school').value);
-                const subject         = san(document.getElementById('reg_subject').value);
-                const phone           = san(document.getElementById('reg_phone') ? document.getElementById('reg_phone').value : '');
-                const password        = document.getElementById('reg_password').value;
+                const name = san(document.getElementById('reg_name').value);
+                const school = san(document.getElementById('reg_school').value);
+                const subject = san(document.getElementById('reg_subject').value);
+                const phone = san(document.getElementById('reg_phone') ? document.getElementById('reg_phone').value : '');
+                const password = document.getElementById('reg_password').value;
                 const confirmPassword = document.getElementById('reg_confirm_password')
-                                            ? document.getElementById('reg_confirm_password').value
-                                            : password;
+                    ? document.getElementById('reg_confirm_password').value
+                    : password;
 
                 if (!name || !password) {
                     showToast('تكايه ناڤ و کلیل بنڤیسه!', 'error');
@@ -1420,7 +1896,7 @@
                 if (submitBtn) { submitBtn.disabled = true; submitBtn.style.opacity = '0.7'; }
 
                 try {
-                    const email    = nameToEmail(name);
+                    const email = nameToEmail(name);
                     const userCred = await fbAuth.createUserWithEmailAndPassword(email, password);
 
                     // Store sanitized data in Firestore
@@ -1445,6 +1921,786 @@
                 }
             });
         }
+
+        // --- AI Assistant Events ---
+        document.getElementById('openAiAssistantBtn')?.addEventListener('click', () => {
+            const topicInput = document.getElementById('aiTopicInput');
+            if (topicInput) topicInput.value = '';
+
+            // Load Gemini Settings
+            const keyInput = document.getElementById('aiGeminiApiKey');
+            const useCheckbox = document.getElementById('aiUseGeminiApi');
+            if (keyInput) keyInput.value = localStorage.getItem(config.keys.geminiApiKey) || '';
+            if (useCheckbox) useCheckbox.checked = localStorage.getItem(config.keys.geminiApiUse) === 'true';
+
+            const loadingContainer = document.getElementById('aiLoadingContainer');
+            if (loadingContainer) loadingContainer.style.display = 'none';
+            const progressBar = document.getElementById('aiProgressBar');
+            if (progressBar) progressBar.style.width = '0%';
+            openModal(document.getElementById('aiModal'));
+        });
+
+        // Save Gemini Settings on modification
+        document.getElementById('aiUseGeminiApi')?.addEventListener('change', (e) => {
+            localStorage.setItem(config.keys.geminiApiUse, e.target.checked);
+        });
+        document.getElementById('aiGeminiApiKey')?.addEventListener('input', (e) => {
+            localStorage.setItem(config.keys.geminiApiKey, e.target.value.trim());
+        });
+
+        document.getElementById('generateAiPlanBtn')?.addEventListener('click', runLocalAIGenerator);
+
+        // --- Voice Dictation Trigger Event ---
+        document.addEventListener('click', (e) => {
+            const micBtn = e.target.closest('.mic-btn');
+            if (micBtn) {
+                e.preventDefault();
+                e.stopPropagation();
+                toggleSpeechRecognition(micBtn.dataset.dictateTarget, micBtn);
+            }
+        });
+    };
+
+    // ==========================================
+    // Local Offline AI Lesson Planner Assistant
+    // ==========================================
+    const runLocalAIGenerator = () => {
+        const topicInput = document.getElementById('aiTopicInput');
+        const subjectSelect = document.getElementById('aiSubjectSelect');
+        const gradeSelect = document.getElementById('aiGradeSelect');
+        const generateBtn = document.getElementById('generateAiPlanBtn');
+        const loadingContainer = document.getElementById('aiLoadingContainer');
+        const progressBar = document.getElementById('aiProgressBar');
+        const statusText = document.getElementById('aiStatusText');
+
+        const topic = topicInput ? topicInput.value.trim() : '';
+        if (!topic) {
+            showToast('تكايه ناڤێ بابەتێ وانەیێ بنڤیسە!', 'error');
+            return;
+        }
+
+        const subject = subjectSelect ? subjectSelect.value : 'general';
+        const grade = gradeSelect ? gradeSelect.value : '1';
+
+        // Check if Gemini API is enabled
+        const useGemini = localStorage.getItem(config.keys.geminiApiUse) === 'true';
+        const geminiApiKey = localStorage.getItem(config.keys.geminiApiKey) || '';
+
+        if (useGemini) {
+            if (!geminiApiKey) {
+                const msgs = {
+                    ku: 'تكايه کلیلێ API یێ Gemini بنڤیسە یان دۆخێ سەر هێڵ لادە بۆ کارکرن ب شێوەیێ بێ ئینتەرنێت!',
+                    ckb: 'تکایە کلیلەی API یی Gemini بنووسە یان دۆخی سەر هێڵ لادە بۆ کارکردن بە شێوەی بێ ئینتەرنێت!',
+                    ar: 'يرجى إدخال مفتاح API لـ Gemini أو إيقاف تشغيل الوضع المتصل لاستخدام المولد المحلي.',
+                    en: 'Please enter your Gemini API Key or disable Online Mode to use the offline generator.'
+                };
+                const currentLang = window.currentLang || 'ku';
+                showToast(msgs[currentLang] || msgs.ku, 'error');
+                return;
+            }
+            runGeminiAIGenerator(topic, subject, grade, geminiApiKey);
+            return;
+        }
+
+        if (generateBtn) generateBtn.disabled = true;
+        if (loadingContainer) loadingContainer.style.display = 'block';
+        if (progressBar) progressBar.style.width = '0%';
+
+        const statusSteps = [
+            { limit: 30, text: 'ژیرییا دەستکرد بابەت و پۆلێ شلوڤە دکەت... 🧠' },
+            { limit: 70, text: 'جاری ئامادەکرنا ئارمانجێن وانەیێ و گەڕیان... 🪄' },
+            { limit: 99, text: 'دارشتنا چالاکی و ئەرکێن قوتابیان ب ڕێکا ناڤخۆیی... ✨' },
+            { limit: 100, text: 'ب دوماهی هات! 🚀' }
+        ];
+
+        let progress = 0;
+        const interval = setInterval(() => {
+            if (progress < 100) {
+                progress += Math.floor(Math.random() * 15) + 5;
+                if (progress > 100) progress = 100;
+
+                if (progressBar) progressBar.style.width = `${progress}%`;
+
+                const step = statusSteps.find(s => progress <= s.limit) || statusSteps[statusSteps.length - 1];
+                if (statusText) statusText.textContent = step.text;
+
+                if (progress === 100) {
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        applyAILessonPlan(topic, subject, grade);
+                        closeModal(document.getElementById('aiModal'));
+                        if (generateBtn) generateBtn.disabled = false;
+                        if (loadingContainer) loadingContainer.style.display = 'none';
+                        showToast('ژیرییا دەستکرد پلان ب سەرکەفتیانە دروست کر! 🪄✨', 'success');
+                    }, 500);
+                }
+            }
+        }, 300);
+    };
+
+    const runGeminiAIGenerator = (topic, subjectKey, grade, apiKey) => {
+        const generateBtn = document.getElementById('generateAiPlanBtn');
+        const loadingContainer = document.getElementById('aiLoadingContainer');
+        const progressBar = document.getElementById('aiProgressBar');
+        const statusText = document.getElementById('aiStatusText');
+
+        if (generateBtn) generateBtn.disabled = true;
+        if (loadingContainer) loadingContainer.style.display = 'block';
+        if (progressBar) progressBar.style.width = '10%';
+
+        const currentLang = window.currentLang || 'ku';
+
+        const langNames = {
+            ku: 'Kurdish (Badini dialect using standard Kurdish Arabic alphabet)',
+            ckb: 'Kurdish (Sorani dialect using standard Kurdish Arabic alphabet)',
+            ar: 'Arabic (اللغة العربية)',
+            en: 'English'
+        };
+        const langName = langNames[currentLang] || langNames.ku;
+
+        const subjectNames = {
+            math: 'Mathematics (بیرکاری / الرياضيات)',
+            science: 'Science (زانست / العلوم)',
+            english: 'English Language (ئینگلیزی / اللغة الإنكليزية)',
+            kurdish: 'Kurdish Language (کوردی / اللغة الكردية)',
+            arabic: 'Arabic Language (عەرەبی / اللغة العربية)',
+            religion: 'Religion / Islamic Education (ئایین / التربية الإسلامية)',
+            social: 'Social Studies (کۆمەڵایەتی / الاجتماعيات)',
+            art: 'Art Education (هونەر / التربية الفنية)',
+            pe: 'Physical Education (وەرزش / التربية الرياضية)',
+            skills: 'Life Skills (کارامەیی / المهارات الحياتية)',
+            computer: 'Computer Science (کۆمپیوتەر / الحاسوب)',
+            biology: 'Biology (زیندەوەر / علم الأحياء)',
+            chemistry: 'Chemistry (کیمیا / الكيمياء)',
+            physics: 'Physics (فیزیا / الفيزياء)',
+            geography: 'Geography (جوگرافیا / الجغرافيا)',
+            history: 'History (مێژوو / التاريخ)',
+            economics: 'Economics (ئابووری / الاقتصاد)',
+            rights: 'Human Rights (ماف / حقوق الإنسان)',
+            genocide: 'Genocide Studies (جینۆساید / دراسات الإبادة الجماعية)',
+            philosophy: 'Philosophy (فەلسەفە / الفلسفة)',
+            general: 'General / Other (گشتی / عام)'
+        };
+        const subjectName = subjectNames[subjectKey] || subjectKey;
+
+        const statusMsgs = {
+            ku: {
+                step1: 'پەیوەندی ب داتابەیسا Gemini دهێتەکرن... 🌐',
+                step2: 'ژیرییا دەستکرد بابەت و پۆلێ شلوڤە دکەت... 🧠',
+                step3: 'دارشتنا پلانا نوی یا وانەیێ... 🪄',
+                err: 'شەبەکەیێ خەلەتییەک دروستکر! لادانا بۆ مۆلیدا بێ ئینتەرنێت...'
+            },
+            ckb: {
+                step1: 'پەیوەندی بە داتابەیسی Gemini دەکرێت... 🌐',
+                step2: 'ژیریی دەستکرد بابەت و پۆلەکە شیکار دەکات... 🧠',
+                step3: 'داڕشتنی پلانی نوێی وانەکە... 🪄',
+                err: 'تۆڕەکە هەڵەیەکی دروستکرد! گەڕانەوە بۆ مۆلیدەی بێ ئینتەرنێت...'
+            },
+            ar: {
+                step1: 'جاري الاتصال بقاعدة بيانات Gemini... 🌐',
+                step2: 'يقوم الذكاء الاصطناعي بتحليل الموضوع والصف... 🧠',
+                step3: 'جاري صياغة خطة الدرس الجديدة... 🪄',
+                err: 'حدث خطأ في الاتصال! جاري التحويل للمولد المحلي...'
+            },
+            en: {
+                step1: 'Connecting to Gemini API... 🌐',
+                step2: 'AI is analyzing topic and grade... 🧠',
+                step3: 'Generating new lesson plan content... 🪄',
+                err: 'Network error! Falling back to local offline generator...'
+            }
+        };
+        const msg = statusMsgs[currentLang] || statusMsgs.ku;
+
+        if (statusText) statusText.textContent = msg.step1;
+        if (progressBar) progressBar.style.width = '30%';
+
+        const prompt = `You are a professional lesson planning assistant for schools. Write a completely unique, highly creative, and detailed daily lesson plan for the topic: "${topic}", subject: "${subjectName}", and grade: "${grade}".
+IMPORTANT: Do NOT use generic or templated phrases. The objective, warm-up (intro), review, activity, and homework MUST be specifically custom-tailored to the technical nuances of the topic (${topic}) for this particular subject (${subjectName}) and grade level (${grade}), rather than general outlines. Make it extremely realistic and practical for a school teacher, ensuring high variety and zero repetitive sentences.
+The response MUST be a single raw JSON object matching this schema EXACTLY:
+{
+  "objective": "Detailed, clear, educational objective for the lesson",
+  "intro": "Engaging warm-up activity (2-5 minutes)",
+  "review": "Quick review of previous concepts (3-5 minutes)",
+  "activity": "Main classroom learning activity (25-30 minutes), group work, explanation, and practice",
+  "homework": "Specific homework assignment matching the topic (2-3 minutes)",
+  "methods": ["play", "socratic", "thinking", "singapore", "verbal", "kwl", "hexagon", "hafftaman", "puzzle", "evidence"],
+  "tools": ["book", "poster", "pen", "body_language", "colored_paper", "science", "map", "student", "whiteboard", "audio", "field_visit", "video", "datashow", "special_questions", "internet", "group"]
+}
+Notes for methods:
+- "thinking" stands for Concept/Mental Map (نەخشێ هزری)
+- "verbal" stands for Semantic/Terminology Map (نەخشێ زاراڤا)
+Select only the methods and tools from the provided list that are relevant and appropriate for this lesson.
+Output language requirement: The fields "objective", "intro", "review", "activity", and "homework" MUST be written completely in the ${langName} language. Do not mix other languages. Use standard educational terminology in the requested language.`;
+
+        setTimeout(() => {
+            if (statusText) statusText.textContent = msg.step2;
+            if (progressBar) progressBar.style.width = '60%';
+        }, 1000);
+
+        fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                contents: [{
+                    parts: [{ text: prompt }]
+                }],
+                generationConfig: {
+                    responseMimeType: 'application/json'
+                }
+            })
+        })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('API request failed');
+                }
+                return response.json();
+            })
+            .then(data => {
+                if (statusText) statusText.textContent = msg.step3;
+                if (progressBar) progressBar.style.width = '90%';
+
+                let text = data.candidates[0].content.parts[0].text.trim();
+                if (text.startsWith('```')) {
+                    text = text.replace(/^```json/, '').replace(/```$/, '').trim();
+                }
+
+                const plan = JSON.parse(text);
+
+                const formattedPlan = {
+                    objective: plan.objective || '',
+                    intro: plan.intro || '',
+                    review: plan.review || '',
+                    activity: plan.activity || '',
+                    homework: plan.homework || '',
+                    methods: Array.isArray(plan.methods) ? plan.methods : [],
+                    tools: Array.isArray(plan.tools) ? plan.tools : []
+                };
+
+                setTimeout(() => {
+                    if (progressBar) progressBar.style.width = '100%';
+
+                    populateLessonPlanUI(formattedPlan, topic, subjectKey, grade);
+
+                    closeModal(document.getElementById('aiModal'));
+                    if (generateBtn) generateBtn.disabled = false;
+                    if (loadingContainer) loadingContainer.style.display = 'none';
+
+                    const successMsgs = {
+                        ku: 'پلان ژ لایێ ژیرییا دەستکرد یا Gemini ڤە ب سەرکەفتیانە هاتە دروستکرن! 🪄✨',
+                        ckb: 'پلان لە لایەن ژیریی دەستکردی Gemini بە سەرکەوتوویی دروستکرا! 🪄✨',
+                        ar: 'تم توليد الخطة بنجاح بواسطة ذكاء Gemini! 🪄✨',
+                        en: 'Lesson plan successfully generated by Gemini AI! 🪄✨'
+                    };
+                    showToast(successMsgs[currentLang] || successMsgs.ku, 'success');
+                }, 800);
+            })
+            .catch(err => {
+                console.error('Gemini API Error:', err);
+                if (statusText) statusText.textContent = msg.err;
+                if (progressBar) progressBar.style.width = '95%';
+
+                setTimeout(() => {
+                    applyLocalFallback(topic, subjectKey, grade);
+                }, 2000);
+            });
+    };
+
+    const applyLocalFallback = (topic, subjectKey, grade) => {
+        const generateBtn = document.getElementById('generateAiPlanBtn');
+        const loadingContainer = document.getElementById('aiLoadingContainer');
+
+        applyAILessonPlan(topic, subjectKey, grade);
+
+        closeModal(document.getElementById('aiModal'));
+        if (generateBtn) generateBtn.disabled = false;
+        if (loadingContainer) loadingContainer.style.display = 'none';
+        const currentLang = window.currentLang || 'ku';
+        const msgs = {
+            ku: 'ژیرییا دەستکرد پلان ب سەرکەفتیانە دروست کر! 🪄✨',
+            ckb: 'ژیریی دەستکرد پلان بە سەرکەوتوویی دروست کرد! 🪄✨',
+            ar: 'تم توليد الخطة بنجاح بواسطة المولد المحلي! 🪄✨',
+            en: 'Lesson plan successfully generated offline! 🪄✨'
+        };
+        showToast(msgs[currentLang] || msgs.ku, 'success');
+    };
+
+    const localAIDatabase = {
+        math: [
+            {
+                keywords: ['جمع', 'كۆكرن', 'addition', '+'],
+                objective: 'قوتابی ل دوماهییا وانەیێ بنەما و چەمکێن کۆکرنا ژمارێن فرە-خانەیی بە دروستی فێر ببیت، بتوانێت نیشانا کۆکرنێ (+) بکاره بینیت، و پاشکەوتێن ڕیزبەندی کۆم بکات ب شێوەیەکێ دروست بۆ چارەسەرکردنا پرسیارێن ژمارەیی یێن ژیانا ڕۆژانە.',
+                intro: 'نیشاندانی دوو دەستە پێنوس یان کەرەستەیێن سادە یێن پۆلی بە جیاواز بە قوتابیان و پسیارکردن: ئەگەر ئەڤان پێکەوە کۆم بکەین دێ بنە چەند؟ تۆمارکردنی وەڵامان ل سەر تەختە و گەنگەشەکرن ل سەر مانا زیادبوونێ (٣ خولەک).',
+                review: 'پێداچوونەوە و لێکدانا بنەمایی یا کۆکرنا ژمارێن سادە ژ ١ تا ٢٠ ب شێوازێ کایەکا خێرا یا پرسیار و وەڵامێن بەکۆم د پۆلێ دا (٤ خولەک).',
+                activity: 'شلوڤەکرنا پرۆسەیا کۆکرنێ بە ڕێکارێن خانەیی (یەکەکان، دەهەکان، سەدەکان) لەسەر تەختەی ڕەش. پێشکەشکردنی سِێ نموونەیێن ورد یێن کۆکرنا بە کۆم و بە جیاواز. دابەشکردنی پۆلێ بۆ گرووپێن ٣ تا ٥ قوتابی بۆ کارکردن ل سەر ڕاهێنانێن لاپەرەکا تایبەت و هاوکاریکردنا قوتابیێن لاواز، و پاشان پێشکەشکردنی وەڵامێن گرووپان ل سەر تەختە ژلایێ قوتابیانەوە (٢٣ خولەک).',
+                homework: 'چارەسەرکردنا پرسیار و ڕاهێنانێن لاپەرە ٢٥ و ٢٦ ژ پەڕتووکا فەرمی یا قوتابی، و نڤیسینا سێ ژمارێن پێنج-خانەیی و کۆمکردنا وان د دەفتەرێ دا (٣ خولەک).',
+                methods: ['play', 'verbal', 'singapore'],
+                tools: ['whiteboard', 'colored_paper', 'student']
+            },
+            {
+                keywords: ['ضرب', 'لێكدانی', 'multiplication', 'جار'],
+                objective: 'قوتابی بتوانێت خشتێ لێکدانێ بە دروستی فێر ببیت، لە چەمکی لێکدان وەک کۆکردنەوەیەکی دووبارە تێبگات، و پرسیار و کێشە کورتەکانی لێکدانێ چارەسەر بکەت.',
+                intro: 'پێشاندانا چەمکێ لێکدانێ وەک پرۆسەیەکا کۆکرنەکا دووبارە ب بەکارهێنانی کەرەستە و بلۆکان (نموونە: ٣ کۆمەڵە و هەر کۆمەڵەیەک ٣ بلۆک) (٣ خولەک).',
+                review: 'پێداچوونەوەیا خێرا ل سەر کۆکرنا دووبارە یا ژمارەکان و نووسینیان لەسەر تەختێ ڕەش (٤ خولەک).',
+                activity: 'پێشاندانی خشتەی لێکدان لەسەر تەختە و ڕوونکردنەوەی شێوازی کارکردنی. ئەنجامدانی ڕاهێنانی بەکۆم لەگەڵ قوتابیان بە شێوەی کایە و گۆرانی پیتەکان. دابەشکردنی قوتابیان بۆ گرووپ بۆ چارەسەرکردنی کورتە پرسیاری لێکدان لەسەر کارتەکان و پێشاندانی وەڵامەکان ل سەر تەختەی سپی (٢٣ خولەک).',
+                homework: 'خەفزکردنا خشتێ لێکدانێ ژ ٢ تا ٥ د دەفتەرێ دا و نووسینی هر خشتەیەک بۆ سێ جاران بە ڕێکی (٣ خولەک).',
+                methods: ['socratic', 'thinking', 'verbal'],
+                tools: ['whiteboard', 'book']
+            },
+            {
+                keywords: ['ملیون', 'ملیار', 'million', 'billion', 'مەزن'],
+                objective: 'قوتابی ل دوماهییا وانەیێ بنەما و چەمکێن ژمارێن مەزن (مەلیون و ملیار) بنڤیسیت و بخوێنیتەوە، بشێت خانەیێن بهایێ جێگۆڕکێ یێن وان دیار بکەت و پرسیاران پێ چارەسەر بکەت ب شێوەیەکێ دروست و ڕێک.',
+                intro: 'پێشاندانا چیکەکێ یاری یان پارەیەکێ مەزنی چاپکری (مەلیون دینار) و پسیارکردن ژ قوتابیان: ئەگەر هەکە مە دەهـ جاران ئەڤ بڕە هەبیت دێ بیتە چەند؟ دێ پێزانینان ل سەر کۆمکرنا سفران گەنگەشە کەین (٣ خولەک).',
+                review: 'پێداچوونەوەیا خێرا ل سەر خانەیێن بهایێ جێگۆڕکێ یێن پێشتر (تا کلتورێ سەدان و هزاران) ل سەر تەختێ ڕەش (٤ خولەک).',
+                activity: 'شلوڤەکرنا بابەتێ (مەلیون و ملیار) ل سەر تەختێ سپی ب کێشانا خشتێ بەهایێ جهی (یەکەیان، هزاران، ملیۆنان، ملیاران) بۆ ڕوونکردنەوەیا بەهایێ جهی یێ ژماران ب دروستی. پاشان دابەشکردنا قوتابیان بۆ گروپێن سێ کەسی بۆ خواندن و نڤیسینا ژمارێن مەزن یێن د ناڤ لاپەڕێن پەڕتووکێ دا دیارکری، و ڕاهێنانا کرداری ل سەر خواندنا دەنگ ب دەنگ و گۆڕینی شێوازێ ژمارەیی بۆ شێوازێ پەیڤی د ناڤ پۆلێ دا (٢٣ خولەک).',
+                homework: 'چارەسەرکردنا پرسیارێن لاپەرە ٢٨ و ٢٩ ژ پەرتۆکا قوتابی، و نڤیسینا سێ ژمارێن پێکهاتوو ژ مەلیون و ملیار د دەفتەرێ دا (٣ خولەک).',
+                methods: ['play', 'thinking', 'singapore'],
+                tools: ['whiteboard', 'colored_paper', 'student']
+            },
+            {
+                keywords: ['هندسة', 'هەندەسە', 'geometry', 'شكل', 'سێگۆشە', 'چوارگۆشە', 'بازنە'],
+                objective: 'قوتابی د وانەیێ دا بشێت جورێن شێوەیێن ئەندازەیی (سێگۆشە، چوارگۆشە, بازنە) و لایەن و گۆشەیێن وان دیار بکەت و ژ یەکتر جیاواز بکەت ب دروستی.',
+                intro: 'پێشاندانا کەرەستەیێن ژیانا ڕۆژانە (وەک ڕاستەکێ، کلاوێ یاری، پەرداخ) و ناساندنی شێوەیێ ئەندازەیی یێ هەر یەک ژ وان (٣ خولەک).',
+                review: 'پێداچوون ل سەر هێڵێن ڕاست و هێڵێن چەماو و چەمکێن سەرەکی یێن ئەندازەیی (٤ خولەک).',
+                activity: 'کێشانا شێوەیێن ئەندازەیی سەرەکی ل سەر تەختێ سپی، پێشاندانا تایبەتمەندیێن هەر شێوەیەکێ (ژمارەیا لایان و گۆشەکان). دابەشکردنا کارتا ڕەنگاوڕەنگ بەسەر قوتابیان دا بۆ دروستکردنی شێوەیێن ئەندازەیی ب بەکارهێنانی داوی یان داران و ناڤکرنا پێکپاتەیێن وان بەکۆم (٢٣ خولەک).',
+                homework: 'دۆزینەوەیا پێنج شێوەیێن ئەندازەیی جیاواز د مال دا و نڤیسینا ناڤێن وان د دەفتەرێ دا (٣ خولەک).',
+                methods: ['discovery', 'thinking', 'hexagon'],
+                tools: ['whiteboard', 'colored_paper']
+            }
+        ],
+        science: [
+            {
+                keywords: ['ماء', 'ئاڤ', 'water', 'دورة', 'باران'],
+                objective: 'قوتابی د قۆناغێن جیاواز یێن خولا ئاڤێ (هەلمین، چڕبوون، بارین) بگەهیت و گرنگیا ئاڤێ بۆ ژیانێ و هاوسەنگییا ژینگەهێ بزانیت.',
+                intro: 'پسیارکردن ل سەر بارانێ و کا چەوا دهێتە خوارێ و ئاڤا سەر عەردی کیڤە دچیت و چەوا دروست دەبێت؟ (٣ خولەک).',
+                review: 'پێداچوونەوەیا بابەتێ سەرچاوێن سروشتی یێن ئاڤێ د جیهانێ دا و سەرچاوەکانی (٤ خولەک).',
+                activity: 'پێشاندانا وێنە و ڤیدیۆ ل سەر خولا ئاڤێ و چاوانییا هەلمین و چڕبوونا ئاڤێ ب ئەنجامدانی تاقیکردنەوەیەکا سادە ب ئاڤا گەرم د پۆلێ دا بۆ دۆزینەوەیا ڕاستییا زانستی بە شێوەی بەکۆم (٢٣ خولەک).',
+                homework: 'کێشانی خولا ئاڤێ د دەفتەرێ دا و ڕەنگکرنا وێ بە تەواوی و پێشکەشکردنی لە وانەی داهاتوودا (٣ خولەک).',
+                methods: ['discovery', 'thinking', 'socratic'],
+                tools: ['poster', 'video']
+            },
+            {
+                keywords: ['أحياء', 'ژینناسی', 'biology', 'خلية', 'تەندروست', 'نبات', 'خوراکی', 'گیانەوەر'],
+                objective: 'قوتابی ب دروستی چەمکێ ئەندامێن زیندوو و پێکپاتەیا خانەیا ڕووەکی و گیانەوەری فێر ببیت و بتوانێت کار و گرنگیا هەر بەشەکێ شلوڤە بکەت.',
+                intro: 'نیشاندانی وێنەیەکا میکرۆسکۆپی یا خانەکا زیندوو یان گەڵایەکێ شین و پسیارکردن: ئەڤ بەرهەمە مەزنە ژ چ هاتیە دروستکرن؟ (٣ خولەک).',
+                review: 'پێداچوونەوەیا جیاوازیێن سەرەکی یێن د ناڤبەرا زیندەوەران و نازیندەوەران دا (٤ خولەک).',
+                activity: 'ڕوونکردنەوەیا پێکپاتەیا خانەیێ (ناوک، پەنیر، سایتۆپلازم) ل سەر تەختە بە بەکارهێنانی پۆستەرەکێ ڕەنگاوڕەنگ. قوتابی دێ شێوازێ بەراوردکرنا خانەیێ ب کارگەیەکێ بچووک گەنگەشە کەن و د شێوەیێ گروپان دا وێنەیێ خانەیێ کێشن و ناڤان بنڤیسن (٢٣ خولەک).',
+                homework: 'نڤیسینا پێنج خالان ل سەر جیاوازیێن د ناڤبەرا خانەیا ڕووەکی و خانەیا گیانەوەری د دەفتەرێ دا (٣ خولەک).',
+                methods: ['discovery', 'thinking', 'socratic'],
+                tools: ['poster', 'video', 'book']
+            },
+            {
+                keywords: ['طبيعة', 'سروشت', 'nature', 'ژینگەهـ', 'بيئة', 'هاوسەنگی'],
+                objective: 'قوتابی تێگەهشتن و هەستیارییەکا باش ل سەر ژینگەهـ و سروشت و پاراستنی داروبار و گیانەوەران و هاوسەنگییا ژینگەهێ بدەستڤەبینیت.',
+                intro: 'پێشاندانا کورتە ڤیدیۆیەکێ ل سەر دارستانەکا جوان و پسیارکردن کا چەوا مرۆڤ دکارن ژینگەهێ بپارِێزن و کاریگەری لەسەر ژیانیان چییە (٣ خولەک).',
+                review: 'پێداچوونەوەیا مانا ژینگەهێ و پێکپاتەیێن وێ یێن زیندەوەر و نازیندەوەر د سروشتدا (٤ خولەک).',
+                activity: 'گەنگەشەکرن ل سەر زنجیرەیا خۆراکی د سروشتێ دا و چاوانییا کاریگەرییا ئێک ئەندام ل سەر تەڤایا ژینگەهێ. قوتابی د گرووپان دا کورتە فۆرمەکێ بۆ پاراستنی سروشتی د پۆلێ دا ئامادە دکەن و پێشاندانی وێ دکەن (٢٣ خولەک).',
+                homework: 'بنڤیسە چ کارەک تە دڤێت ئەنجام بدەی بۆ کێمکرنا پیسبوونا ژینگەهێ د گەڕەکا خوە دا بۆ پاراستنی سروشتی (٣ خولەک).',
+                methods: ['thinking', 'verbal', 'puzzle'],
+                tools: ['video', 'poster']
+            }
+        ],
+        english: [
+            {
+                keywords: ['greeting', 'hello', 'introductions', 'hi'],
+                objective: 'Students will be able to greet classmates with "Hello/Hi", ask "What\'s your name?", and answer "My name is..." with high confidence and proper English pronunciation.',
+                intro: 'Walk into the classroom waving and saying "Hello!" enthusiastically to get students\' attention, initiating a fun greeting sequence (3 mins).',
+                review: 'Review English alphabet letters song to refresh verbal capabilities (4 mins).',
+                activity: 'Model greeting dialogues on the board. Let students stand up and practice greetings with at least 3 peers in the classroom, followed by representative group roleplaying at the front of the class (23 mins).',
+                homework: 'Practice introducing yourself to family members in English at home and write a 3-line dialogue in your notebook (3 mins).',
+                methods: ['play', 'verbal'],
+                tools: ['student', 'audio']
+            }
+        ],
+        kurdish: [
+            {
+                keywords: ['پیتێن', 'letters', 'ئەلفوبێ', 'زمان'],
+                objective: 'قوتابی بتوانێت پیتا دیاریکراو بناسێت، بنووسێت و لەگەڵ وشەکاندا لێکیان بداتەوە بە شێوەیەکێ دروست د دەفتەر و تەختەدا.',
+                intro: 'نیشاندانی چەند وێنەیەکی سەرنجڕاکێش کە بە پیتی نوێ دەست پێ دەکەن بۆ ڕاکێشانا چاڤان و ڕوونکردنەوەی بە کورتە چیرۆکێک (٣ خولەک).',
+                review: 'پێداچوونەوەی خێرا بە پیتەکانی پێشوو بە شێوازی یاری وێنەکان ل سەر تەختێ ڕەش بە شێوازێ بەکۆم (٤ خولەک).',
+                activity: 'فێرکردنی شێوازی دەنگ و نڤیسینی پیتی نوێ لەسەر تەختە و ڕاهێنانی قوتابیان لەسەر دەفتەرەکانیان، دابەشکردنی قوتابیان بۆ دوو گرووپ بۆ نووسینی وشەکان لەسەر کێبڕکێ (٢٣ خولەک).',
+                homework: 'نڤیسینی پیتی نوێ بۆ پێنج جاران لە دەفتەردا بە خەتەکا جوان و ڕێک بە بەکارهێنانی ڕەنگەکان (٣ خولەک).',
+                methods: ['verbal', 'puzzle'],
+                tools: ['whiteboard', 'poster']
+            }
+        ],
+        arabic: [
+            {
+                keywords: ['حروف', 'أبجدية', 'قراءة', 'لغة'],
+                objective: 'أن يتعرف الطالب على الحرف الجديد صوتاً ورسماً وكتابةً، ويقرأ كلمات تحتوي عليه بشكل صحيح.',
+                intro: 'عرض مجسمات أو صور تبدأ بالحرف الجديد وسؤال الطلاب عن أسمائها لتشويقهم (3 دقائق).',
+                review: 'مراجعة سريعة للحروف السابقة بطريقة البطاقات الخاطفة السريعة (4 دقائق).',
+                activity: 'شرح طريقة لفظ الحرف وكتابته بأشكاله المختلفة على السبورة، وحل تدريبات الكتاب المدرسي بشكل جماعي وثنائي (23 دقيقة).',
+                homework: 'كتابة الحرف الجديد مع حركاته الثلاث في دفتر الواجب الدراسي (3 دقائق).',
+                methods: ['verbal', 'discovery'],
+                tools: ['whiteboard', 'book']
+            }
+        ]
+    };
+
+    const populateLessonPlanUI = (plan, topic, subjectKey, grade) => {
+        const dict = i18n[currentLang] || i18n.ku;
+        const subjectName = dict['opt_' + subjectKey] || subjectKey;
+
+        document.getElementById('subject').value = subjectName;
+
+        document.getElementById('lesson_objective').value = plan.objective || '';
+        document.getElementById('introduction').value = plan.intro || '';
+        document.getElementById('review').value = plan.review || '';
+        document.getElementById('main_activity').value = plan.activity || '';
+        document.getElementById('homework').value = plan.homework || '';
+
+        document.querySelectorAll('#teaching_methods input').forEach(cb => {
+            cb.checked = plan.methods.includes(cb.value);
+        });
+        document.querySelectorAll('#learning_tools input').forEach(cb => {
+            cb.checked = plan.tools.includes(cb.value);
+        });
+
+        const rows = document.querySelectorAll('#scheduleTableBody tr');
+        if (rows.length > 0) {
+            const classInput = rows[0].querySelector('input[data-key="class"]');
+            if (classInput) {
+                const dict = i18n[currentLang] || i18n.ku;
+                classInput.value = `${dict.class_label || 'Grade'} ${grade}`;
+            }
+            const topicInput = rows[0].querySelector('input[data-key="topic"]');
+            if (topicInput) {
+                topicInput.value = topic;
+            }
+        }
+
+        const allTAs = [
+            'lesson_objective', 'introduction', 'review', 'main_activity', 'homework'
+        ];
+        allTAs.forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.dispatchEvent(new Event('input'));
+        });
+
+        triggerAutosave();
+    };
+
+    const applyAILessonPlan = (topic, subjectKey, grade) => {
+        let plan = null;
+
+        const dbList = localAIDatabase[subjectKey];
+        if (dbList) {
+            const query = topic.toLowerCase();
+            plan = dbList.find(item =>
+                item.keywords.some(kw => query.includes(kw))
+            );
+        }
+
+        if (!plan) {
+            plan = generateDynamicAIPlan(topic, subjectKey, grade);
+        }
+
+        populateLessonPlanUI(plan, topic, subjectKey, grade);
+    };
+
+    const generateDynamicAIPlan = (topic, subjectKey, grade = '1') => {
+        const getHash = (str) => {
+            let hash = 0;
+            for (let i = 0; i < str.length; i++) {
+                hash = (hash << 5) - hash + str.charCodeAt(i);
+                hash |= 0;
+            }
+            return Math.abs(hash);
+        };
+
+        const h = getHash(topic);
+        const sShift = getHash(subjectKey || 'general');
+        const gShift = parseInt(grade) || 1;
+
+        const oIdx = (h + sShift + gShift + 1) % 4;
+        const iIdx = (h + sShift + gShift + 2) % 4;
+        const rIdx = (h + sShift + gShift + 3) % 4;
+        const aIdx = (h + sShift + gShift + 4) % 4;
+        const hwIdx = (h + sShift + gShift + 5) % 4;
+
+        const kurdishSyn = {
+            objectives: [
+                (t) => `قوتابی ل دوماهییا وانەیێ بنەما و چەمکێن سەرەکی یێن بابەتێ (${t}) بە دروستی فێر ببیت، بتوانێت پێناسیەکا زانستی بۆ دەستنیشان بکەت، و پێکهاتەیان دیار بکەت ب شێوەیەکێ دروست بۆ چارەسەرکردنا پرسیارێن تایبەت.`,
+                (t) => `ئارمانجا سەرەکی ئەوە کو قوتابی بشێت بابەتێ (${t}) بگەهیت و پێکهاتەیێن جیاواز یێن دیار بکەت، و شارەزاییەکا باش د چارەسەرکرنا پرسیارێن پێوەندیدار دا دەستڤەبینیت دگەل هاوڕێیان.`,
+                (t) => `فێربوونا چەمکێن دەستپێکی و پێشکەفتی یێن بابەتێ (${t}) و چاوانییا بەکارهێنانا ڤان زانیارییان د ژیانا ڕۆژانە دا بە شێوازەکێ کرداری و دروست و ب دەستڤەئانینا کارامەیان.`,
+                (t) => `پەرەپێدانی شیانێن قوتابیان د بابەتێ (${t}) دا، ب شێوازەکێ کو بتوانن هەموو بەش و مۆدێلێن جیاواز یێن ڤی بابەتی بناسن و شیكاری بۆ بکەن ب دروستی.`
+            ],
+            intros: [
+                (t) => `پیشاندانی وێنە یان نموونەیەکی کەتوار ژ ژیانا ڕۆژانە یێ پێوەندیدار بە بابەتێ نوو (${t}) بۆ ڕاکێشانا چاڤان و سەرنجا قوتابیان د پۆلێ دا و نووسینی ناڤان (٣ خولەک).`,
+                (t) => `پێشکەشکردنی کورتە چیرۆکەکا سەرنجڕاکێش یان دیاردەیەکا سروشتی ل سەر بابەتێ (${t}) و ئاراستەکردنی پسیارەکا کراوە بۆ هاندانا مێشکێ قوتابیان و پشکداریکردنا وان (٣ خولەک).`,
+                (t) => `دەستپێکرنی وانەیێ ب پێشاندانی هێما یان کەرەستەیەکی فێرکاری یێ کەتوار کو بە ڕاستەوخۆ گرێدای بابەتێ (${t}) یە و پسیارکردن ژ قوتابیان بۆ دۆزینەوەیا ڕاستییان (٣ خولەک).`,
+                (t) => `گەنگەشەکرن و گفتوگۆیەکی کورت لەگەڵ قوتابیان دەربارەی تێبینییەکانیان ل سەر بابەتێ (${t}) و چۆن د ژیانا خوە دا دبینن و چارەسەر دکەن (٣ خولەک).`
+            ],
+            reviews: [
+                (t) => `پێداچوونەوەیا خێرا ل سەر بنەما و زانیاریێن پێشین یێن قوتابیان دەربارەی (${t}) ب ڕێکا پسیار و وەڵامێن بەکۆم ل سەر تەختێ سپی (٤ خولەک).`,
+                (t) => `گرێدانی وانەیا ڕابردوو ب وانەیا نوو ل سەر بابەتێ (${t}) بە نووسینی چەند وشە یان یاسایەکی سەرەکی ل سەر تەختەی ڕەش بۆ نووکرنەوەیا زانیارییان (٤ خولەک).`,
+                (t) => `پێداچوون ل سەر وانەیا پێشوو ب کایەکا کورت یا دەقیقی دا کو قوتابی تێدا پێوەندییا زانیارییێن خوە ب بابەتێ نوو (${t}) دیار بکەن (٤ خولەک).`,
+                (t) => `هەڵسەنگاندن و پێداچوونەوەی خێرا بە کارامەییەکانی پێشوو یێن قوتابیان کو پشتگیری بابەتێ نوو یێ (${t}) دکەن ل سەر تەختێ ڕەش (٤ خولەک).`
+            ],
+            activities: [
+                (t) => `شلوڤەکرن و ڕوونکردنەوەیا بەتر و وردەکاریێن بابەتێ (${t}) ل سەر تەختەی ڕەش ب پێشاندانی چەمکان و نیشاندانی چەندین نموونە و یاسایێن کرداری یێن جیاواز دگەل چارەسەرکردنا وان ب پشكدارییا قوتابیان. پاشان دابەشکردنی پۆلێ بۆ گروپێن کارکەر یێن بچووک (٣ تا ٥ قوتابی) بۆ ڕاهێنان و چارەسەرکردنی پرسیارێن لاپەڕێن پەڕتووکێ و دروستکردنی کێبڕکێ د ناڤبەرا وان دا و هاندانی قوتابیێن لاواز ژلایێ هاوڕێیەکانیانەوە (٢٣ خولەک).`,
+                (t) => `پێشاندانی بابەتێ (${t}) بە شێوازێ وێنەیی یان ب بەکارهێنانی کارت و مۆدێلان. فێرکردنی قوتابیان بۆ بەراوردکردن و دۆزینەوەیا پەیوەندییان د بابەتێ نوو دا. دابەشکردنی پۆل بۆ تیمێن جیاواز بۆ کارکردنی پراکتیکی لەسەر دەفتەرەکانیان و پێشکەشکردنی وەڵامەکان ل سەر تەختە ژلایێ نوێنەرێ هەر گرووپەکێ ڤە و پێدانی فیدباک ژلایێ مامۆستا ڤە (٢٣ خولەک).`,
+                (t) => `ڕوونکردنەوەیا تێۆری یا گشتگیر ل سەر بابەتێ (${t}) و پاشان ئەنجامدانی چالاکیەکا کرداری ب بەکارهێنانی کەرەستە و پۆستەرێن فێرکاری. دابەشکردنی قوتابیان بۆ گرووپێن جیاواز بۆ دیاریکردن و دەستنیشانکردنی پێکهاتەیان، و نووسینی ڕاپۆرتەکا کورت ل سەر ئەنجامان د دەفتەرێ دا ب هەڤکاری و وردبینی (٢٣ خولەک).`,
+                (t) => `شرحکردنی پرۆسە و چەمکێن بابەتێ (${t}) ل سەر تەختێ سپی بە نموونەی کرداری ژ پەڕتووکا فەرمی. دابەشکردنی کارتێن کار بەسەر قوتابیان دا بۆ چارەسەرکردنی بە کۆم و بە جیاواز، پاشان ئەنجامدانی گفتوگۆیەکی گشتی د پۆلێ دا بۆ دڵنیابوون لە تێگەهشتنی گشتی یێ بابەتێ وانەیێ (٢٣ خولەک).`
+            ],
+            homeworks: [
+                (t) => `چارەسەرکردن و نڤیسینا پرسیار و ڕاهێنانێن بەشێ (${t}) د پەڕتووکا فەرمی یا قوتابی دا ل لاپەڕێن دیاریکری د دەفتەرا ئەرکێ مال دا ب خەتەکا جوان و ڕێکخستی (٣ خولەک).`,
+                (t) => `نڤیسینی سێ نموونەیێن جیاواز ل سەر بەکارهێنانی بابەتێ (${t}) د ژیانا ڕۆژانە دا و کێشانی وێنەیەکا کورت ل سەر بابەت د دەفتەرێ دا بۆ هەلسەنگاندنێ (٣ خولەک).`,
+                (t) => `چارەسەرکرنا ڕاهێنانێن بەشێ (${t}) ژ پەڕتووکا ڕاهێنانان و نڤیسینی کورتەیەکا سادە یا پێکهاتوو ژ سێ دێڕان ل سەر وانەیا نوو (٣ خولەک).`,
+                (t) => `ئامادەکردنی پرسیارەک و وەڵامەک لەسەر بابەتێ نوێ یێ (${t}) د دەفتەرێ دا بە یارمەتی خێزانێ بۆ پشکنین د وانەیا داهاتوودا (٣ خولەک).`
+            ]
+        };
+
+        const soraniSyn = {
+            objectives: [
+                (t) => `قوتابی لە کۆتایی وانەکەدا بنەما و چەمکە سەرەکییەکانی بابەتی (${t}) بە دروستی فێر ببێت، بتوانێت پێناسەیەکی زانستی بۆ دەستنیشان بکات، و پێکهاتەکان دیار بکات بە شێوازێکی دروست بۆ چارەسەرکردنی پرسیارە تایبەتەکان.`,
+                (t) => `ئامانجی سەرەکی ئەوەیە کە قوتابی بتوانێت لە بابەتی (${t}) تێبگات و پێکهاتە جیاوازەکان دیار بکات، و شارەزاییەکی باش لە چارەسەرکردنی پرسیارە پەیوەندیدارەکاندا بەدەستبهێنێت لەگەڵ هاوڕێکانیدا.`,
+                (t) => `فێربوونی چەمکە سەرەتایی و پێشەکەوتووەکانی بابەتی (${t}) و چۆنيەتی بەکارهێنانی ئەم زانیارییانە لە ژیانی ڕۆژانەدا بە شێوازێکی کرداری و دروست و بەدەستهێنانی کارامەیییەکان.`,
+                (t) => `پەرەپێدانی تواناکانی قوتابیان لە بابەتی (${t}) دا، بە شێوازێک کە بتوانن هەموو بەش و مۆدێلە جیاوازەکانی ئەم بابەتە بناسن و شیکاری بۆ بکەن بە دروستی.`
+            ],
+            intros: [
+                (t) => `پیشاندانی وێنە یان نموونەیەکی ڕاستەقینە لە ژیانی ڕۆژانە کە پەیوەندیدارە بە بابەتی نوێ (${t}) بۆ ڕاکێشانی سەرنجی قوتابیان لە پۆلدا و نووسینی ناوەکان (٣ خولەک).`,
+                (t) => `پێشکەشکردنی کورتە چیرۆکێکی سەرنجڕاکێش یان دیاردەیەکی سروشتی لەسەر بابەتی (${t}) و ئاراستەکردنی پرسیارێکی کراوە بۆ هاندانی مێشکی قوتابیان و بەشداریپێکردنیان (٣ خولەک).`,
+                (t) => `دەستپێکردنی وانەکە بە پیشاندانی هێما یان کەرەستەیەکی فێرکاری ڕاستەقینە کە بە ڕاستەوخۆ گرێدراوی بابەتی (${t}) یە و پرسیارکردن لە قوتابیان بۆ دۆزینەوەی ڕاستییەکان (٣ خولەک).`,
+                (t) => `گفتوگۆیەکی کورت لەگەڵ قوتابیان دەربارەی تێبینییەکانیان لەسەر بابەتی (${t}) و چۆن لە ژیانی خۆیاندا دەیبینن و چارەسەری دەکەن (٣ خولەک).`
+            ],
+            reviews: [
+                (t) => `پێداچوونەوەی خێرا لەسەر بنەما و زانیارییە پێشینەکانی قوتابیان دەربارەی (${t}) بە ڕێگای پرسیار و وەڵامەکانی بەکۆم لەسەر تەختەی سپی (٤ خولەک).`,
+                (t) => `گرێدانی وانەی ڕابردوو بە وانەی نوێ لەسەر بابەتی (${t}) بە نووسینی چەند وشە یان یاسایەکی سەرەکی لەسەر تەختەی ڕەش بۆ نوێکردنەوەی زانیارییەکان (٤ خولەک).`,
+                (t) => `پێداچوونەوە لەسەر وانەی پێشوو بە یارییەکی کورت کە قوتابیان تێیدا پەیوەندی زانیارییەکانی خۆیان بە بابەتی نوێ (${t}) دیار بکەن (٤ خولەک).`,
+                (t) => `هەڵسەنگاندن و پێداچوونەوەی خێرا بە کارامەییەکانی پێشووی قوتابیان کە پاڵپشتی بابەتی نوێی (${t}) دەکەن لەسەر تەختەی ڕەش (٤ خولەک).`
+            ],
+            activities: [
+                (t) => `شیکردنەوە و ڕوونکردنەوەی زیاتر و وردەکارییەکانی بابەتی (${t}) لەسەر تەختەی ڕەش بە پیشاندانی چەمکەکان و پیشاندانی چەندین نموونە و یاسای کرداری جیاواز لەگەڵ چارەسەرکردنیان بە بەشداری قوتابیان. پاشان دابەشکردنی پۆلەکە بۆ گرووپی بچووک (٣ تا ٥ قوتابی) بۆ ڕاهێنان و چارەسەرکردنی پرسیارەکانی لاپەڕەکانی پەڕتووکەکە و دروستکردنی کێبڕکێ لە نێوانیاندا (٢٣ خولەک).`,
+                (t) => `پیشاندانی بابەتی (${t}) بە شێوازی وێنەیی یان بە بەکارهێنانی کارت و مۆدێلەکان. فێرکردنی قوتابیان بۆ بەراوردکردن و دۆزینەوەی پەیوەندییەکان لە بابەتی نوێدا. دابەشکردنی پۆل بۆ تیمە جیاوازەکان بۆ کارکردنی پراکتیکی لەسەر دەفتەرەکانیان و پێشکەشکردنی وەڵامەکان لەسەر تەختە لەلایەن نوێنەری هەر گرووپێکەوە (٢٣ خولەک).`,
+                (t) => `ڕوونکردنەوەی تیۆری گشتگیر لەسەر بابەتی (${t}) و پاشان ئەنجامدانی چالاکییەکی کرداری بە بەکارهێنانی کەرەستە و پۆستەرە فێرکارییەکان. دابەشکردنی قوتابیان بۆ گرووپە جیاوازەکان بۆ دیاریکردن و دەستنیشانکردنی پێکهاتەکان، و نووسینی ڕاپۆرتێکی کورت لەسەر ئەنجامەکان لە دەفتەردا (٢٣ خولەک).`,
+                (t) => `شیکردنەوەی پرۆسە و چەمکەکانی بابەتی (${t}) لەسەر تەختەی سپی بە نموونەی کرداری لە پەڕتووکی فەرمی. دابەشکردنی کارتی کار بەسەر قوتابیاندا بۆ چارەسەرکردنی بە کۆم، پاشان ئەنجامدانی گفتوگۆیەکی گشتی لە پۆلدا بۆ دڵنیابوون لە تێگەیشتنی گشتی (٢٣ خولەک).`
+            ],
+            homeworks: [
+                (t) => `چارەسەرکردن و نووسینی پرسیار و ڕاهێنانەکانی بەشی (${t}) لە پەڕتووکی فەرمی قوتابیدا لە لاپەڕە دیاریکراوەکان لە دەفتەری ئەرکی ماڵەوەدا بە خەتێکی جوان و ڕێکخراو (٣ خولەک).`,
+                (t) => `نووسینی سێ نموونەی جیاواز لەسەر بەکارهێنانی بابەتی (${t}) لە ژیانی ڕۆژانەدا و کێشانی وێنەیەکی کورت لەسەر بابەتەکە لە دەفتەردا بۆ هەڵسەنگاندن (٣ خولەک).`,
+                (t) => `چارەسەرکردنی ڕاهێنانەکانی بەشی (${t}) لە پەڕتووکی ڕاهێنانەکان و نووسینی کورتەیەکی سادە کە پێکهاتبێت لە سێ دێڕ لەسەر وانە نوێیەکە (٣ خولەک).`,
+                (t) => `ئامادەکردنی پرسیارێک و وەڵامێک لەسەر بابەتی نوێی (${t}) لە دەفتەردا بە یارمەتی خێزان بۆ پێداچوونەوە لە وانەی داهاتوودا (٣ خولەک).`
+            ]
+        };
+
+        const arabicSyn = {
+            objectives: [
+                (t) => `أن يتعرف الطالب في نهاية الحصّة الدراسية على المفاهيم والقواعد الأساسية الخاصة بموضوع (${t}) بشكل صحيح، وأن يتمكن من تطبيق القوانين لحل التمارين بدقة وموضوعية.`,
+                (t) => `يهدف هذا الدرس إلى تمكين الطالب من استيعاب وفهم فكرة (${t}) وتحديد عناصره المختلفة، واكتساب مهارة جيدة في حل المسائل الحسابية والعملية المرتبطة به مع الزملاء.`,
+                (t) => `فهم المبادئ الأولية والمتقدمة لموضوع (${t}) وكيفية استخدام هذه المعلومات والمهارات في الحياة اليومية بشكل عملي ومستقل وتطبيق القوانين بنجاح.`,
+                (t) => `تطوير قدرات الطلاب التحليلية في موضوع (${t})، بحيث يستطيعون التعرف على الأشكال والنماذج المختلفة للموضوع وحل المشكلات المتعلقة بها بكل سهولة.`
+            ],
+            intros: [
+                (t) => `عرض صور أو عينات ملموسة من واقع الحياة اليومية مرتبطة بالموضوع الجديد (${t}) لجذب انتباه الطلاب واهتمامهم في الصف وطرح الأسئلة الحوارية (3 دقائق).`,
+                (t) => `تقديم قصة قصيرة مشوقة أو ظاهرة علمية/طبيعية حول موضوع (${t}) وطرح سؤال مفتوح لتنشيط التفكير والذهن لدى المتعلمين وحثهم على الإجابة (3 دقائق).`,
+                (t) => `بدء الدرس بعرض رمز أو وسيلة تعليمية مجسدة ترتبط مباشرة بدرس (${t}) وسؤال الطلاب عن معلوماتهم السابقة حولها لاستثارة الشغف لديهم (3 دقائق).`,
+                (t) => `إجراء مناقشة وحوار قصير مع الطلاب حول مشاهداتهم اليومية لموضوع (${t}) وكيف يرونه في البيئة المحيطة بهم وسبل الاستفادة العملية منه (3 دقائق).`
+            ],
+            reviews: [
+                (t) => `إجراء مراجعة سريعة للمعلومات والخبرات السابقة للطلاب حول موضوع (${t}) عن طريق أسئلة وأجوبة تفاعلية على السبورة لتقييم المكتسبات (4 دقائق).`,
+                (t) => `ربط الدرس السابق بالدرس الجديد حول موضوع (${t}) بكتابة بعض الكلمات أو القوانين المحورية على السبورة لتنشيط الذاكرة وتسهيل الفهم (4 دقائق).`,
+                (t) => `مراجعة المفاهيم السابقة بلعبة تعليمية قصيرة يربط فيها الطالب معلوماته القديمة بموضوع درس اليوم (${t}) بطريقة تنافسية وممتعة (4 دقائق).`,
+                (t) => `تقييم سريع للمهارات السابقة المكتسبة التي تدعم موضوع الدرس الجديد (${t}) من خلال بطاقات خاطفة وأسئلة شفوية سريعة (4 دقائق).`
+            ],
+            activities: [
+                (t) => `شرح وتوضيح تفاصيل موضوع (${t}) على السبورة البيضاء مع كتابة المفاهيم العلمية والقوانين الرياضية، وتقديم أمثلة عملية متعددة وحلها بمشاركة تفاعلية من الطلاب. ثم تقسيم الصف إلى مجموعات صغيرة (3 إلى 5 طلاب) للعمل على حل تمارين الكتاب المدرسي وتشجيع التعاون ومساعدة الطلاب الضعفاء من قبل أقرانهم وتوجيه المعلم لهم (23 دقيقة).`,
+                (t) => `عرض موضوع (${t}) بطريقة بصرية باستخدام بطاقات تعليمية أو مجسمات، وتعليم الطلاب كيفية استنتاج العلاقات وحل المسائل في مجموعات ثنائية على دفاترهم، ثم يقوم ممثل كل مجموعة بعرض الحل على السبورة وتصحيحه جماعياً وإبداء الملاحظات الهامة (23 دقيقة).`,
+                (t) => `تقديم شرح نظري وافٍ لموضوع (${t}) ثم إجراء نشاط عملي تطبيقي باستخدام وسائل إيضاح، حيث يعمل الطلاب في مجموعات لتطبيق الخطوات وتدوين الملاحظات والاستنتاجات في دفاترهم ومناقشتها للوصول للنتائج (23 دقيقة).`,
+                (t) => `شرح العملية الحسابية/العلمية الخاصة بموضوع (${t}) من خلال أمثلة الكتاب الرسمي، وتوزيع أوراق عمل على الطلاب لحلها جماعياً وفردياً، ثم فتح باب النقاش العام للتأكد من فهم جميع الطلاب لهدف الدرس المخطط له (23 دقيقة).`
+            ],
+            homeworks: [
+                (t) => `حل كتابة الواجبات والتمارين الخاصة بموضوع (${t}) في الدفتر المدرسي من الصفحات المحددة في الكتاب المنهجي بخط واضح ومرتب لتأكيد الفهم (3 دقائق).`,
+                (t) => `كتابة ثلاثة أمثلة متنوعة حول كيفية الاستفادة من موضوع (${t}) في الحياة اليومية ورسم توضيح بسيط للدرس في دفتر الواجب كنشاط إثرائي (3 دقائق).`,
+                (t) => `حل تدريبات كتاب النشاط الخاصة بدرس (${t}) وكتابة ملخص بسيط لا يتجاوز ثلاثة أسطر يلخص ما تعلمه الطالب اليوم في الحصة الدراسية (3 دقائق).`,
+                (t) => `تحضير سؤال وإجابة مبتكرة حول موضوع الدرس الجديد (${t}) في الدفتر لمراجعته في بداية الحصة القادمة مع زملاء الصف (3 دقائق).`
+            ]
+        };
+
+        const englishSyn = {
+            objectives: [
+                (t) => `Students will be able to identify, understand, and apply the core principles and structures of (${t}) accurately in their practical and written exercises.`,
+                (t) => `To enable students to comprehend the main concept of (${t}), explain its different components, and gain strong problem-solving skills in related activities.`,
+                (t) => `To build a solid understanding of both basic and advanced features of (${t}) and discuss how to use this knowledge in daily real-life situations.`,
+                (t) => `To develop students' analytical skills regarding (${t}), allowing them to categorize different models and solve textbook exercises independently.`
+            ],
+            intros: [
+                (t) => `Introduce the topic (${t}) by showing real-world images or objects to trigger interest and spark a short classroom discussion (3 mins).`,
+                (t) => `Start the lesson with an engaging short story or scenario related to (${t}) and ask an open question to stimulate active learning (3 mins).`,
+                (t) => `Whip up excitement by putting a card or symbol representing (${t}) on the board and asking students to guess its relevance (3 mins).`,
+                (t) => `Begin with a quick warm-up talk about what students already know or observe in their surroundings regarding (${t}) (3 mins).`
+            ],
+            reviews: [
+                (t) => `Conduct a quick interactive Q&A session to review students' prior knowledge and assumptions about (${t}) (4 mins).`,
+                (t) => `Connect the previous lesson with the new topic (${t}) by writing key vocabulary words or rules on the whiteboard (4 mins).`,
+                (t) => `Review prerequisite skills using a short check-in activity that bridges prior concepts to the current lesson on (${t}) (4 mins).`,
+                (t) => `Evaluate past grammar/vocabulary concepts that support the comprehension of today's topic (${t}) using flashcards (4 mins).`
+            ],
+            activities: [
+                (t) => `Explain the details of (${t}) on the board with key definitions and grammar/math patterns, providing practical examples. Divide the class into small groups (3 to 5 students) to solve workbook exercises together, encouraging peer teaching and collective explanation (23 mins).`,
+                (t) => `Present the topic of (${t}) visually with charts or cards. Guide students to identify connections and practice dialogue/equations in pairs on their work sheets, followed by student presentations at the board (23 mins).`,
+                (t) => `Provide a comprehensive theoretical overview of (${t}), then run a hands-on learning activity. Students work in groups to note down observations, complete sentences, and construct summary guides (23 mins).`,
+                (t) => `Demonstrate the main patterns of (${t}) using textbook exercises. Distribute task sheets for individual and group practice, ending with a whole-class review to assess learning outcomes (23 mins).`
+            ],
+            homeworks: [
+                (t) => `Complete all assigned workbook questions on (${t}) in your notebook with clean and organized handwriting (3 mins).`,
+                (t) => `Write three sentences illustrating how (${t}) is used in your daily life, and draw a simple sketch showing the concept (3 mins).`,
+                (t) => `Solve exercises in the supplementary activity book for (${t}) and write a 3-line summary of what you learned today (3 mins).`,
+                (t) => `Create one question and its answer based on today's lesson of (${t}) in your notebook to share with a partner tomorrow (3 mins).`
+            ]
+        };
+
+        let selectedSyn = kurdishSyn;
+        if (currentLang === 'ckb') selectedSyn = soraniSyn;
+        else if (currentLang === 'ar') selectedSyn = arabicSyn;
+        else if (currentLang === 'en') selectedSyn = englishSyn;
+
+        let methods = ['verbal', 'thinking'];
+        let tools = ['whiteboard', 'book'];
+
+        if (subjectKey === 'math') {
+            methods = ['play', 'verbal', 'thinking'];
+            tools = ['whiteboard', 'student'];
+        } else if (subjectKey === 'science') {
+            methods = ['discovery', 'thinking', 'socratic'];
+            tools = ['poster', 'video'];
+        } else if (subjectKey === 'english') {
+            methods = ['play', 'verbal'];
+            tools = ['student', 'audio'];
+        }
+
+        return {
+            objective: selectedSyn.objectives[oIdx](topic),
+            intro: selectedSyn.intros[iIdx](topic),
+            review: selectedSyn.reviews[rIdx](topic),
+            activity: selectedSyn.activities[aIdx](topic),
+            homework: selectedSyn.homeworks[hwIdx](topic),
+            methods: methods,
+            tools: tools
+        };
+    };
+
+    // --- Voice Dictation (Speech-to-Text) Logic ---
+    let activeRecognition = null;
+    let activeMicBtn = null;
+
+    const toggleSpeechRecognition = (targetId, btn) => {
+        const recognitionClass = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!recognitionClass) {
+            showToast('الإدخال الصوتي غير مدعوم في متصفحك حالياً.', 'error');
+            return;
+        }
+
+        const targetInput = document.getElementById(targetId);
+        if (!targetInput) return;
+
+        if (activeRecognition) {
+            activeRecognition.stop();
+            if (activeMicBtn === btn) {
+                return;
+            }
+        }
+
+        const recognition = new recognitionClass();
+        recognition.continuous = true;
+        recognition.interimResults = false;
+
+        let langCode = 'ar-IQ';
+        if (currentLang === 'en') {
+            langCode = 'en-US';
+        } else {
+            // Check the current subject or content to choose language
+            const subjectVal = (document.getElementById('subject')?.value || '').toLowerCase();
+            const isEnglishSubject = subjectVal.includes('english') || subjectVal.includes('ئینگلیزی') || subjectVal.includes('انجليزي') || subjectVal.includes('انكليزي');
+            if (isEnglishSubject) {
+                langCode = 'en-US';
+            } else {
+                langCode = 'ar-IQ'; // Fallback to fully supported Arabic (Iraq)
+            }
+        }
+
+        recognition.lang = langCode;
+
+        recognition.onstart = () => {
+            activeRecognition = recognition;
+            activeMicBtn = btn;
+            btn.classList.add('mic-active');
+            btn.innerHTML = '<i class="fas fa-microphone-slash"></i>';
+
+            const startMsgs = {
+                ku: 'جاری الاستماعە... تو دکاری نوکە باخڤی 🎙️',
+                ckb: 'جاری الاستماعە... دەتوانی ئێستا قسە بکەیت 🎙️',
+                ar: 'جاري الاستماع... يمكنك التحدث الآن 🎙️',
+                en: 'Listening... You can speak now 🎙️'
+            };
+            showToast(startMsgs[currentLang] || startMsgs.ku, 'info');
+        };
+
+        recognition.onresult = (event) => {
+            const resultText = event.results[event.results.length - 1][0].transcript;
+            const spacer = targetInput.value ? ' ' : '';
+            targetInput.value += spacer + resultText;
+            targetInput.dispatchEvent(new Event('input'));
+        };
+
+        recognition.onerror = (e) => {
+            console.error('Speech recognition error:', e);
+            btn.classList.remove('mic-active');
+            btn.innerHTML = '<i class="fas fa-microphone"></i>';
+
+            const errMsgs = {
+                'not-allowed': {
+                    ku: 'پێدانا دەستووردانێ بۆ مایکڕۆفۆنێ هاتە ڕەتکرن! تکایە ڕێگە بدە.',
+                    ckb: 'مۆڵەتی بەکارهێنانی مایکرۆفۆن ڕەتکرایەوە! تکایە ڕێگە بدە.',
+                    ar: 'تم رفض إذن الوصول إلى الميكروفون! يرجى تفعيل الإذن من إعدادات المتصفح.',
+                    en: 'Microphone permission denied! Please enable it in browser settings.'
+                },
+                'no-speech': {
+                    ku: 'چ دەنگ نەهاتنە بیستن! تکایە نێزیکی مایکڕۆفۆنێ ببە و دووبارە باخڤە.',
+                    ckb: 'هیچ دەنگێک نەبیسترا! تکایە لە مایکرۆفۆنەکە نزیک ببنەوە و دووبارە قسە بکەن.',
+                    ar: 'لم يتم كشف أي صوت! يرجى التحدث بوضوح بالقرب من الميكروفون.',
+                    en: 'No speech detected! Please speak clearly near the microphone.'
+                },
+                'network': {
+                    ku: 'خەلەتی د پەيوەندییا ئینتەرنێتێ دا! بۆ کارکرنا مایکڕۆفۆنێ پێدڤی ب ئینتەرنێتێ هەیە.',
+                    ckb: 'هەڵە لە پەیوەندی ئینتەرنێت! بۆ کارکردنی مایکرۆفۆن پێویستت بە ئینتەرنێت هەیە.',
+                    ar: 'خطأ في الشبكة! خدمة الإملاء الصوتي تتطلب اتصالاً بالإنترنت.',
+                    en: 'Network error! Speech recognition requires an internet connection.'
+                },
+                'default': {
+                    ku: 'خەلەتییەک د مایکڕۆفۆنێ دا ڕوویدا: ' + e.error,
+                    ckb: 'هەڵەیەک لە مایکرۆفۆنەکەدا ڕوویدا: ' + e.error,
+                    ar: 'حدث خطأ في الاستماع: ' + e.error,
+                    en: 'Speech recognition error: ' + e.error
+                }
+            };
+
+            const code = e.error || 'default';
+            const category = errMsgs[code] ? code : 'default';
+            const errorMsg = errMsgs[category][currentLang] || errMsgs[category].ku;
+            showToast(errorMsg, 'error');
+        };
+
+        recognition.onend = () => {
+            btn.classList.remove('mic-active');
+            btn.innerHTML = '<i class="fas fa-microphone"></i>';
+            if (activeRecognition === recognition) {
+                activeRecognition = null;
+                activeMicBtn = null;
+
+                const endMsgs = {
+                    ku: 'تۆمارکرن هاتە ڕاگرتن.',
+                    ckb: 'تۆمارکردن ڕاگیرا.',
+                    ar: 'توقف الاستماع.',
+                    en: 'Listening stopped.'
+                };
+                showToast(endMsgs[currentLang] || endMsgs.ku, 'info');
+            }
+        };
+
+        recognition.start();
     };
 
     // Service Worker & PWA Installation Logic
@@ -1497,31 +2753,17 @@
         }
     };
 
-    // One-Time Update Notice Feature
-    const CURRENT_APP_VERSION = "2.4.0";
-    const checkAppUpdate = () => {
-        const lastSeenVersion = localStorage.getItem('last_seen_app_version');
-        if (lastSeenVersion !== CURRENT_APP_VERSION) {
-            const updateModal = document.getElementById('updateModal');
-            if (updateModal) {
-                setTimeout(() => {
-                    openModal(updateModal);
-                }, 500);
-            }
-        }
-    };
-
     document.addEventListener('DOMContentLoaded', () => {
         handlePreloader();
         applySavedTheme();
         setLanguage(currentLang);
         setupEventListeners();
         updateUserUI();
+        initPinSystem();
         clearForm();
         checkAutosave();
         loadCollapsedState();
         registerPWA();
-        checkAppUpdate();
         dom.allTextareas.forEach(updatePrintableContent);
     });
 })();

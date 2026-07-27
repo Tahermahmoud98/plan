@@ -1,4 +1,4 @@
-const CACHE_NAME = 'plan-pwa-v14';
+const CACHE_NAME = 'plan-pwa-v26';
 const ASSETS = [
   './',
   './index.html',
@@ -43,24 +43,24 @@ self.addEventListener('fetch', (event) => {
           if (networkResponse && networkResponse.status === 200) {
             caches.open(CACHE_NAME).then((cache) => cache.put(event.request, networkResponse));
           }
-        }).catch(() => {/* Offline fallback */});
+        }).catch(() => {/* Offline fallback */ });
         return cachedResponse;
       }
       return fetch(event.request).then((networkResponse) => {
         // Dynamically cache external CDN assets (Fonts, Icons) for maximum mobile loading speed
         const url = new URL(event.request.url);
         if (
-          networkResponse && 
+          networkResponse &&
           networkResponse.status === 200 &&
-          (url.hostname === 'cdnjs.cloudflare.com' || 
-           url.hostname === 'fonts.googleapis.com' || 
-           url.hostname === 'fonts.gstatic.com')
+          (url.hostname === 'cdnjs.cloudflare.com' ||
+            url.hostname === 'fonts.googleapis.com' ||
+            url.hostname === 'fonts.gstatic.com')
         ) {
           const responseClone = networkResponse.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, responseClone));
         }
         return networkResponse;
-      }).catch(() => {/* Network failure */});
+      }).catch(() => {/* Network failure */ });
     })
   );
 });
