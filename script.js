@@ -831,7 +831,9 @@
     });
 
     const triggerAutosave = () => {
-        dom.autosaveStatus.textContent = 'خەزنکرن...';
+        if (dom.autosaveStatus.textContent !== 'خەزنکرن...') {
+            dom.autosaveStatus.textContent = 'خەزنکرن...';
+        }
         clearTimeout(autosaveTimeout);
         autosaveTimeout = setTimeout(() => {
             const data = getFormData();
@@ -1153,10 +1155,16 @@
 
         document.getElementById('planSheet').addEventListener('input', triggerAutosave);
 
-        dom.allTextareas.forEach(ta => ta.addEventListener('input', () => {
-            resizeTextarea(ta);
-            updatePrintableContent(ta);
-        }));
+        dom.allTextareas.forEach(ta => {
+            let rafId = null;
+            ta.addEventListener('input', () => {
+                if (rafId) cancelAnimationFrame(rafId);
+                rafId = requestAnimationFrame(() => {
+                    resizeTextarea(ta);
+                    updatePrintableContent(ta);
+                });
+            });
+        });
 
         document.getElementById('addRowBtn').addEventListener('click', () => createTableRow());
 
