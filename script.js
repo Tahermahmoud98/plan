@@ -674,7 +674,7 @@
         let counter = parent.querySelector('.word-count-display');
         if (!counter) {
             counter = document.createElement('span');
-            counter.className = 'word-count-display no-print';
+            counter.className = 'word-count-display';
             parent.appendChild(counter);
         }
         const words = textarea.value.trim().split(/\s+/).filter(word => word.length > 0);
@@ -1093,7 +1093,6 @@
         });
 
         document.getElementById('saveLocalBtn').addEventListener('click', saveDataToLocal);
-        document.getElementById('printBtn').addEventListener('click', () => window.print());
 
         document.getElementById('saveImgBtn').addEventListener('click', () => {
             showToast("دروستکرنا وێنەی...", "info");
@@ -1165,15 +1164,6 @@
         window.addEventListener('click', () => { if (dom.actionsDropdown.classList.contains('show')) dom.actionsDropdown.classList.remove('show'); });
 
         document.getElementById('archiveBtn').addEventListener('click', () => { renderArchive(); openModal(dom.archiveModal); });
-        const updateBtn = document.getElementById('updateBtn');
-        if (updateBtn) {
-            updateBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                if (dom.actionsDropdown) dom.actionsDropdown.classList.remove('show');
-                const targetModal = document.getElementById('updateModal');
-                if (targetModal) openModal(targetModal);
-            });
-        }
         const updateOkBtn = document.getElementById('updateModalOk');
         if (updateOkBtn) {
             updateOkBtn.addEventListener('click', () => {
@@ -1434,6 +1424,7 @@
                     showToast('هەژمارا تە ب سەرکەفتیانە هاتە چێکرن! ✨', 'success');
                     registerFormEl.reset();
                 } catch (err) {
+                    console.error('Registration failed with error:', err);
                     if (err.code === 'auth/email-already-in-use') {
                         showToast('ئەڤ ناڤە یێ هاتیە تۆمارکرن بەری نوکە!', 'error');
                     } else if (err.code === 'auth/weak-password') {

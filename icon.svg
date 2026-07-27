@@ -1,115 +1,132 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <!-- Rich Background Radial Gradient -->
-    <radialGradient id="notebookBg" cx="50%" cy="30%" r="85%">
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="40%" r="60%">
       <stop offset="0%" stop-color="#1e293b"/>
-      <stop offset="50%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#090d16"/>
     </radialGradient>
 
-    <!-- Metallic 24K Gold Gradient -->
-    <linearGradient id="goldPen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fef08a"/>
-      <stop offset="25%" stop-color="#facc15"/>
-      <stop offset="50%" stop-color="#ca8a04"/>
-      <stop offset="75%" stop-color="#eab308"/>
-      <stop offset="100%" stop-color="#fef9c3"/>
+    <!-- Glassmorphic Notebook Cover Gradient -->
+    <linearGradient id="notebookCover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
     </linearGradient>
 
-    <!-- Metallic Silver Pen Barrel -->
-    <linearGradient id="silverPen" x1="0%" y1="0%" x2="100%" y2="100%">
+    <!-- Notebook Page Gradient -->
+    <linearGradient id="pageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="50%" stop-color="#cbd5e1"/>
-      <stop offset="100%" stop-color="#64748b"/>
+      <stop offset="70%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
     </linearGradient>
 
-    <!-- Notebook Leather Cover Gradient -->
-    <linearGradient id="coverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="50%" stop-color="#1e3a8a"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+    <!-- Metallic 24K Gold Gradient for Checkmark -->
+    <linearGradient id="goldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="20%" stop-color="#d97706"/>
+      <stop offset="40%" stop-color="#fef08a"/>
+      <stop offset="60%" stop-color="#ca8a04"/>
+      <stop offset="80%" stop-color="#fef9c3"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
     </linearGradient>
 
-    <!-- Notebook Paper Page Gradient -->
-    <linearGradient id="paperGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+    <!-- Light Gold highlight for 3D Bevel -->
+    <linearGradient id="goldHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f1f5f9"/>
+      <stop offset="30%" stop-color="#fef08a"/>
+      <stop offset="70%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#854d0e"/>
     </linearGradient>
 
-    <!-- Glow & Shadow Filters -->
-    <filter id="penGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <!-- Cyan/Blue Neon Glow Gradient -->
+    <linearGradient id="cyanGlowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+
+    <!-- Silver Metal Gradient for Rings -->
+    <linearGradient id="silverRing" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="35%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+
+    <!-- Soft Drop Shadows and Blur Filters -->
+    <filter id="shadowMain" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000" flood-opacity="0.6"/>
     </filter>
 
-    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.65"/>
+    <filter id="glowGold" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="25" result="blur"/>
     </filter>
   </defs>
 
+  <!-- 1. Background Squircle (App Icon Wrapper) -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="3"/>
 
-  <!-- Main 3D Notebook Container -->
-  <g filter="url(#softShadow)" transform="translate(10, -10)">
-    <!-- Notebook Leather Back Cover -->
-    <rect x="110" y="80" width="295" height="340" rx="16" fill="url(#coverGrad)" stroke="url(#goldPen)" stroke-width="2"/>
+  <!-- 2. Soft Ambient Glow Behind Notebook -->
+  <circle cx="256" cy="220" r="140" fill="#0ea5e9" opacity="0.12" filter="url(#glowSoft)"/>
+  <circle cx="350" cy="180" r="80" fill="#facc15" opacity="0.15" filter="url(#glowSoft)"/>
 
-    <!-- Notebook Paper Pages Block -->
-    <rect x="125" y="90" width="270" height="320" rx="12" fill="url(#paperGrad)"/>
+  <!-- 3. Notebook Group -->
+  <g filter="url(#shadowMain)">
+    <!-- Back Cover Shadow/Outlines -->
+    <rect x="135" y="80" width="242" height="280" rx="24" fill="#020617" opacity="0.5" />
+    
+    <!-- Notebook Cover (Left spine side) -->
+    <rect x="130" y="76" width="252" height="280" rx="22" fill="url(#notebookCover)" stroke="#0284c7" stroke-width="1.5" opacity="0.95"/>
 
-    <!-- Spiral Rings Binding (Left Side) -->
+    <!-- Left Spine Details (Binder lines) -->
+    <rect x="130" y="76" width="24" height="280" rx="0" fill="rgba(0, 0, 0, 0.25)" style="clip-path: inset(0 0 0 0 round 22px 0 0 22px);"/>
+    <line x1="142" y1="84" x2="142" y2="348" stroke="#38bdf8" stroke-width="2" opacity="0.4"/>
+    <line x1="148" y1="84" x2="148" y2="348" stroke="#0284c7" stroke-width="1" opacity="0.3"/>
+
+    <!-- Notebook Inner Paper Pages -->
+    <rect x="164" y="86" width="208" height="260" rx="14" fill="url(#pageGrad)" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Page Ruling Lines (Modern, Elegant) -->
+    <line x1="184" y1="125" x2="348" y2="125" stroke="#94a3b8" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+    <line x1="184" y1="165" x2="348" y2="165" stroke="#94a3b8" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+    <line x1="184" y1="205" x2="348" y2="205" stroke="#94a3b8" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+    <line x1="184" y1="245" x2="348" y2="245" stroke="#94a3b8" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+    <line x1="184" y1="285" x2="310" y2="285" stroke="#94a3b8" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+
+    <!-- Top Binding Spiral Rings (Clean & Modern) -->
     <!-- Ring 1 -->
-    <rect x="100" y="110" width="35" height="12" rx="6" fill="url(#goldPen)"/>
+    <rect x="180" y="58" width="16" height="38" rx="8" fill="url(#silverRing)" stroke="#1e293b" stroke-width="1"/>
     <!-- Ring 2 -->
-    <rect x="100" y="150" width="35" height="12" rx="6" fill="url(#goldPen)"/>
+    <rect x="248" y="58" width="16" height="38" rx="8" fill="url(#silverRing)" stroke="#1e293b" stroke-width="1"/>
     <!-- Ring 3 -->
-    <rect x="100" y="190" width="35" height="12" rx="6" fill="url(#goldPen)"/>
-    <!-- Ring 4 -->
-    <rect x="100" y="230" width="35" height="12" rx="6" fill="url(#goldPen)"/>
-    <!-- Ring 5 -->
-    <rect x="100" y="270" width="35" height="12" rx="6" fill="url(#goldPen)"/>
-    <!-- Ring 6 -->
-    <rect x="100" y="310" width="35" height="12" rx="6" fill="url(#goldPen)"/>
-    <!-- Ring 7 -->
-    <rect x="100" y="350" width="35" height="12" rx="6" fill="url(#goldPen)"/>
-
-    <!-- Notebook Page Lines (Lesson Plan Lines) -->
-    <line x1="160" y1="135" x2="365" y2="135" stroke="#0284c7" stroke-width="3" opacity="0.6" stroke-dasharray="4 2"/>
-    <line x1="160" y1="170" x2="365" y2="170" stroke="#94a3b8" stroke-width="2.5" opacity="0.7"/>
-    <line x1="160" y1="205" x2="365" y2="205" stroke="#94a3b8" stroke-width="2.5" opacity="0.7"/>
-    <line x1="160" y1="240" x2="365" y2="240" stroke="#94a3b8" stroke-width="2.5" opacity="0.7"/>
-    <line x1="160" y1="275" x2="365" y2="275" stroke="#94a3b8" stroke-width="2.5" opacity="0.7"/>
-    <line x1="160" y1="310" x2="320" y2="310" stroke="#94a3b8" stroke-width="2.5" opacity="0.7"/>
-
-    <!-- Lesson Checkmark Items on Notebook -->
-    <path d="M 160 170 L 168 178 L 180 162" fill="none" stroke="#059669" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M 160 205 L 168 213 L 180 197" fill="none" stroke="#059669" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M 160 240 L 168 248 L 180 232" fill="none" stroke="#059669" stroke-width="3.5" stroke-linecap="round"/>
-
-    <!-- TM Badge Embossed on Bottom Right Corner of Notebook -->
-    <circle cx="355" cy="365" r="24" fill="#0f172a" stroke="url(#goldPen)" stroke-width="2"/>
-    <text x="355" y="373" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="18" fill="url(#goldPen)" text-anchor="middle">TM</text>
+    <rect x="316" y="58" width="16" height="38" rx="8" fill="url(#silverRing)" stroke="#1e293b" stroke-width="1"/>
   </g>
 
-  <!-- 3D Modern Pen Floating Diagonally Across Notebook -->
-  <g filter="url(#penGlow)" transform="translate(10, -10)">
-    <!-- Main Pen Body Shaft -->
-    <path d="M 400 80 L 260 300" stroke="url(#silverPen)" stroke-width="14" stroke-linecap="round"/>
-    <!-- Pen Gold Trims -->
-    <path d="M 370 128 L 350 160" stroke="url(#goldPen)" stroke-width="14" stroke-linecap="butt"/>
-    <!-- Pen Gold Clip -->
-    <path d="M 405 85 L 350 170" fill="none" stroke="url(#goldPen)" stroke-width="4" stroke-linecap="round"/>
-    <!-- Pen Gold Nib Tip -->
-    <polygon points="260,300 240,325 248,332 272,312" fill="url(#goldPen)"/>
-    <!-- Pen Tip Writing Glow Diamond -->
-    <circle cx="240" cy="325" r="5" fill="#ffffff"/>
-    <polygon points="240,314 244,323 253,325 244,328 240,337 236,328 227,325 236,323" fill="url(#goldPen)"/>
+  <!-- 4. Dynamic Swooshing Gold Checkmark with Glow -->
+  <!-- Back Glow for Checkmark Tip -->
+  <circle cx="390" cy="140" r="40" fill="#facc15" opacity="0.3" filter="url(#glowSoft)"/>
+  
+  <g filter="url(#shadowMain)">
+    <!-- Base Gold Checkmark -->
+    <path d="M 195,225 C 215,230 238,265 258,285 C 293,250 355,170 405,135 C 375,185 308,270 273,305 C 263,312 248,312 243,305 C 228,285 208,245 195,225 Z" fill="url(#goldGrad)" />
+    
+    <!-- 3D Beveled Highlight Layer -->
+    <path d="M 200,227 C 217,232 236,263 256,282 C 290,248 350,173 397,140 C 370,185 306,265 271,298 C 263,305 250,305 245,298 C 231,280 211,243 200,227 Z" fill="url(#goldHighlight)" opacity="0.9"/>
   </g>
 
-  <!-- App Title Typography "پلانا روژانە" -->
-  <g filter="url(#penGlow)">
-    <text x="256" y="470" font-family="'Noto Kufi Arabic', 'Almarai', Arial, sans-serif" font-weight="900" font-size="38" fill="url(#goldPen)" text-anchor="middle" letter-spacing="1">پلانا روژانە</text>
+  <!-- 5. App Title Typography "پلانا روژانە" -->
+  <g filter="url(#glowGold)">
+    <text x="256" y="445" 
+          font-family="'Noto Kufi Arabic', 'Almarai', 'Segoe UI', Arial, sans-serif" 
+          font-weight="900" 
+          font-size="42" 
+          fill="url(#goldGrad)" 
+          text-anchor="middle" 
+          letter-spacing="0.5">پلانا روژانە</text>
   </g>
 </svg>
